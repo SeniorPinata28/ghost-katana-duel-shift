@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/isolation_overseer.gd" id="1_boss"]
+
+[ext_resource type="Script" path="res://scripts/editor_previews/boss_preview.gd" id="2_preview"]
+
+[sub_resource type="CapsuleShape2D" id="CollisionShape"]
+radius = 32.0
+height = 112.0
+
+[node name="Boss" type="CharacterBody2D"]
+script = ExtResource("1_boss")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -56)
+shape = SubResource("CollisionShape")
+
+[node name="EditorPreview" type="Node2D" parent="."]
+script = ExtResource("2_preview")

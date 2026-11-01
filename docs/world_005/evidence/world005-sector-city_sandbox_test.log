@@ -1,0 +1,29 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS 18 editable building instances
+PASS Six connected district zones
+PASS City launcher works from starting bedroom
+PASS Developer city mode enters street
+PASS One shared Player in city mode
+PASS New street supports Player
+PASS City test has save isolation and free powers
+PASS City test cannot overwrite story save
+PASS Active target actually patrols
+PASS Pause stops target movement
+PASS Paused target keeps physics collision
+PASS Step advances paused targets
+PASS Quick selector exposes kinetic power in city
+PASS Boss uses supplied Aurora sprite asset
+PASS Boss moves during phase one
+PASS Boss attack cycle is active
+PASS Boss aims from projectile muzzle toward hero body
+PASS Boss armor break transitions to phase two
+PASS Real enemy projectile is visible to ability targeting
+PASS Enemy projectile can be reflected
+PASS Leaving city restores normal save writes
+PASS City exit returns to original bedroom and position
+PASS City testing does not grant permanent story progress
+PASS Boss alert state restored
+PASS Small test room also has live targets
+PASS Small-room target actually moves
+PASS Building exit returns to its own street door

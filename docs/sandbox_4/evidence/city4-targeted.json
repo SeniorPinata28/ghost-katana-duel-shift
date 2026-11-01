@@ -1,0 +1,113 @@
+{
+  "checks": [
+    {
+      "check": "18 editable building instances",
+      "pass": true
+    },
+    {
+      "check": "Six connected district zones",
+      "pass": true
+    },
+    {
+      "check": "City launcher works from starting bedroom",
+      "pass": true
+    },
+    {
+      "check": "Developer city mode enters street",
+      "pass": true
+    },
+    {
+      "check": "One shared Player in city mode",
+      "pass": true
+    },
+    {
+      "check": "New street supports Player",
+      "pass": true
+    },
+    {
+      "check": "City test has save isolation and free powers",
+      "pass": true
+    },
+    {
+      "check": "City test cannot overwrite story save",
+      "pass": true
+    },
+    {
+      "check": "Active target actually patrols",
+      "pass": true
+    },
+    {
+      "check": "Pause stops target movement",
+      "pass": true
+    },
+    {
+      "check": "Paused target keeps physics collision",
+      "pass": true
+    },
+    {
+      "check": "Step advances paused targets",
+      "pass": true
+    },
+    {
+      "check": "Quick selector exposes kinetic power in city",
+      "pass": true
+    },
+    {
+      "check": "Boss uses supplied Aurora sprite asset",
+      "pass": true
+    },
+    {
+      "check": "Boss moves during phase one",
+      "pass": true
+    },
+    {
+      "check": "Boss attack cycle is active",
+      "pass": true
+    },
+    {
+      "check": "Boss aims from projectile muzzle toward hero body",
+      "pass": true
+    },
+    {
+      "check": "Boss armor break transitions to phase two",
+      "pass": true
+    },
+    {
+      "check": "Real enemy projectile is visible to ability targeting",
+      "pass": true
+    },
+    {
+      "check": "Enemy projectile can be reflected",
+      "pass": true
+    },
+    {
+      "check": "Leaving city restores normal save writes",
+      "pass": true
+    },
+    {
+      "check": "City exit returns to original bedroom and position",
+      "pass": true
+    },
+    {
+      "check": "City testing does not grant permanent story progress",
+      "pass": true
+    },
+    {
+      "check": "Boss alert state restored",
+      "pass": true
+    },
+    {
+      "check": "Small test room also has live targets",
+      "pass": true
+    },
+    {
+      "check": "Small-room target actually moves",
+      "pass": true
+    },
+    {
+      "check": "Building exit returns to its own street door",
+      "pass": true
+    }
+  ],
+  "failed": 0
+}

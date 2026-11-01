@@ -1,0 +1,40 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Cut produces real HP damage after preparation
+PASS One boundary cannot repeat damage to same target
+PASS Space step changes actual Player position
+PASS Kinetic dash moves actual Player through physics
+PASS Snare catches moving target and sets hold duration
+PASS Held target actually stops horizontal movement
+PASS Impulse propels real cargo
+PASS Propelled cargo damages target on collision
+PASS Toggle opens a linked collision gate
+PASS Jam disables powered mechanism and closes linked gate
+PASS Temporary jam expires and device resumes
+PASS Repair restores device and actual passage
+PASS Repeated repair explains rejection without charging
+PASS Reflection accepts live incoming projectile
+PASS Returned projectile deals real counterattack damage
+PASS Returned projectile does not harm its new owner
+PASS Dampening visibly reduces projectile speed
+PASS Barrier creates a physics obstacle
+PASS Barrier consumes actual incoming projectile and durability
+PASS Guard creates personal protection
+PASS Personal guard absorbs actual incoming projectile
+PASS Real Aurora projectile also consumes barrier durability
+PASS Reflected Aurora projectile safely crosses Player collision
+PASS Mechanics disables real Aurora drone beam
+PASS 24px wall is made of sixteen independent collision cells
+PASS Intact wall blocks full Player capsule
+PASS Removing local cells creates a real traversable hole
+PASS Reset restores wall image, health and collision
+PASS Ability cuts real wall cells rather than only drawing a line
+PASS City includes hundreds of destructible facade/deck cells
+PASS Original facade hidden behind destructible replacement
+PASS Original facade hidden behind destructible replacement
+PASS Original facade hidden behind destructible replacement
+PASS Original facade hidden behind destructible replacement
+PASS Four city buildings use real destructible facades
+PASS Zone four devices and actors do not spawn inside solid facades
+PASS Reset moves hero out of rebuilt terrain to safe zone entry
+WORLD005 RESULTS 37/37

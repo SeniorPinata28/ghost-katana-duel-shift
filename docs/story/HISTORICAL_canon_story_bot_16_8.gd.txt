@@ -1,0 +1,145 @@
+extends "res://tests/level_builder_bot.gd"
+
+func _run_episode() -> void:
+    probe = "story_cautious"
+    accident = city.get_node("GameplayObjects/AccidentSequence")
+    if hero.died.is_connected(city._on_death):
+        hero.died.disconnect(city._on_death)
+    observations["teleports"] = 0
+    observations["default_debug_unlock"] = hero.animation_test_unlock
+    phase("Обычный татуировщик: авария рядом с салоном")
+    await tick(18)
+    if not await walk_to(455):
+        await finish()
+        return
+    await _tap_action("interact")
+    observations["salon_before_contact_opened"] = city.studio_station.menu_open
+    await _tap_action("ui_accept")
+    observations["before_contact_no_tattoos"] = TattooManager.owned_tattoos().is_empty()
+    await _tap_action("ui_cancel")
+    phase("Идти на помощь, пройти первую встречу осторожно")
+    await _ground_traverse(1615, 900)
+    observations["first_combat_survived"] = not hero.dead
+    if hero.dead:
+        await finish()
+        return
+    if not accident.core_reached:
+        await _ground_traverse(accident.global_position.x + accident.crawl_distance, 180)
+    phase("Контакт с Люмом: краска откликается")
+    Input.action_press("neon")
+    await tick(100)
+    Input.action_release("neon")
+    await tick(3)
+    observations["contact_complete"] = accident.completed
+    observations["contact_grants_no_tattoos"] = TattooManager.owned_tattoos().is_empty()
+    observations["flight_after_contact"] = hero.neon.is_flying()
+    observations["movement_after_contact"] = hero.has_tattoo_ability("movement")
+    if not accident.completed:
+        failures.append("Contact did not complete")
+        await finish()
+        return
+    phase("Вернуться к ремеслу: мой салон и первый рисунок")
+    if not await walk_to(455, 400):
+        await finish()
+        return
+    await _tap_action("interact")
+    await _tap_action("ui_accept")
+    observations["no_auto_application"] = not TattooManager.has_tattoo("spatial_cut")
+    var select_key := InputEventKey.new()
+    select_key.physical_keycode = KEY_1
+    select_key.pressed = true
+    Input.parse_input_event(select_key)
+    await tick(3)
+    select_key = InputEventKey.new()
+    select_key.physical_keycode = KEY_1
+    Input.parse_input_event(select_key)
+    await tick(12)
+    await _tap_action("ui_accept")
+    observations["tattoo_applied_at_salon"] = TattooManager.has_tattoo("spatial_cut")
+    await _tap_action("ui_cancel")
+    phase("Испытать пространственный разрез катаной")
+    if not await walk_to(315):
+        await finish()
+        return
+    # The final braking correction can face right; turn toward the left target.
+    Input.action_press("move_left")
+    await tick(2)
+    Input.action_release("move_left")
+    await tick(4)
+    observations["ink_before_cut"] = LumManager.local_charge
+    Input.action_press("attack")
+    await tick(35)
+    Input.action_release("attack")
+    await tick(20)
+    observations["ink_after_cut"] = LumManager.local_charge
+    observations["practice_target_confirmed"] = bool(SaveManager.get_value("first_cut_mastered", false))
+    observations["active_cut_count"] = NeonLineManager.active_lines.size()
+    await tick(25)
+    observations["cut_survives_swing"] = not NeonLineManager.active_lines.is_empty() and hero.combat.attack_active <= 0
+    observations["future_powers_unavailable"] = not TattooManager.can_use("portals") and not TattooManager.can_use("object_animation") and not TattooManager.can_use("reality_distortion") and not hero.has_tattoo_ability("movement")
+    observations["arm_mark_visible"] = hero.sprite.get_node("TattooArmMark").visible
+    observations["aurora_detected"] = bool(SaveManager.get_value("aurora_anomaly_detected", false))
+    phase("Найти сведения о втором рисунке в архиве")
+    if not await walk_to(680):
+        await finish()
+        return
+    await _tap_action("interact")
+    observations["archive_opened"] = city.get_node("StoryRoute168").menu_open
+    observations["second_sketch_found"] = bool(SaveManager.get_value("object_animation_sketch_found", false))
+    await _tap_action("ui_cancel")
+    observations["second_power_not_granted"] = not TattooManager.has_tattoo("object_animation") and not TattooManager.can_use("object_animation")
+    phase("Перечитать сохранение и проверить рисунок")
+    SaveManager.save_game()
+    SaveManager.load_game()
+    observations["tattoo_persisted"] = TattooManager.has_tattoo("spatial_cut")
+    observations["first_cut_persisted"] = bool(SaveManager.get_value("first_cut_mastered", false))
+    observations["second_clue_persisted"] = bool(SaveManager.get_value("object_animation_sketch_found", false))
+    phase("Вернуться в салон и изучить неполный второй рисунок")
+    if not await walk_to(455):
+        await finish()
+        return
+    await _tap_action("interact")
+    select_key = InputEventKey.new()
+    select_key.physical_keycode = KEY_2
+    select_key.pressed = true
+    Input.parse_input_event(select_key)
+    await tick(3)
+    select_key = InputEventKey.new()
+    select_key.physical_keycode = KEY_2
+    Input.parse_input_event(select_key)
+    await tick(12)
+    observations["second_sketch_inspected"] = SaveManager.get_value("selected_tattoo_sketch", "") == "object_animation" and city.studio_station.apply_button.disabled
+    await _tap_action("ui_accept")
+    observations["second_power_not_granted"] = not TattooManager.has_tattoo("object_animation")
+    await _tap_action("ui_cancel")
+    observations["objective"] = city.objective.text
+    observations["complete"] = observations["contact_complete"] and observations["tattoo_applied_at_salon"] and observations["practice_target_confirmed"] and observations["cut_survives_swing"] and observations["no_auto_application"] and observations["arm_mark_visible"] and observations["aurora_detected"] and observations["second_sketch_found"] and observations["second_power_not_granted"] and observations["second_clue_persisted"] and observations["second_sketch_inspected"] and not hero.dead
+    if not observations["complete"]:
+        failures.append("Canonical slice did not complete")
+    await finish()
+
+func _tap_action(action: String) -> void:
+    await tick(12)
+    Input.action_press(action)
+    await tick(2)
+    Input.action_release(action)
+    await tick(12)
+
+func finish() -> void:
+    release_all()
+    for action in ["neon", "move_down", "shoot", "aim_up", "dash", "attack", "ui_accept", "ui_cancel"]:
+        Input.action_release(action)
+    observations["frames"] = frames
+    observations["dead"] = hero.dead
+    note("canonical_bot_finished", {"observations": observations, "failures": failures})
+    var file := FileAccess.open(output_dir.path_join("CANON_PLAYTEST.json"), FileAccess.WRITE)
+    file.store_string(JSON.stringify({"observations": observations, "failures": failures, "events": events, "path": path_samples, "renderVerified": false}, "  "))
+    file.close()
+    NeonLineManager.clear_lines()
+    await tick(10)
+    city.queue_free()
+    await get_tree().process_frame
+    await get_tree().process_frame
+    SaveManager.state = SaveManager.DEFAULT_STATE.duplicate(true)
+    SaveManager.save_game()
+    get_tree().quit(0 if failures.is_empty() else 1)

@@ -1,0 +1,40 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+BOT 0000 phase {"name":"Спальня → ванная → зеркало → спальня"}
+BOT 0058 interaction_discovered {"target":"bedroom_door"}
+BOT 0070 walk_arrival {"frames":52,"x":6755.52490234375,"y":189.53385925293}
+BOT 0083 interaction_discovered {"target":"dialogue"}
+BOT 0109 interaction_discovered {"target":"bathroom_exit"}
+BOT 0131 interaction_discovered {"target":"mirror"}
+BOT 0142 walk_arrival {"frames":20,"x":6646.38232421875,"y":189.600006103516}
+BOT 0240 walk_arrival {"frames":20,"x":6678.0,"y":189.600006103516}
+BOT 0318 walk_arrival {"frames":52,"x":6755.52490234375,"y":189.53385925293}
+BOT 0357 interaction_discovered {"target":"tattoo_door"}
+BOT 0370 phase {"name":"Салон до контакта: кресло и закрытый рисунок"}
+BOT 0396 interaction_discovered {"target":"pigments"}
+BOT 0417 interaction_discovered {"target":"workbench"}
+BOT 0435 interaction_discovered {"target":"chair"}
+BOT 0447 walk_arrival {"frames":77,"x":6583.3017578125,"y":189.600006103516}
+BOT 0602 walk_arrival {"frames":77,"x":6758.3251953125,"y":189.53385925293}
+BOT 0654 phase {"name":"Лапшичная: сесть, поговорить, заказать рамен и встать"}
+BOT 0688 interaction_discovered {"target":"seat"}
+BOT 0703 walk_arrival {"frames":49,"x":6553.79541015625,"y":189.600006103516}
+BOT 0881 walk_arrival {"frames":48,"x":6452.875,"y":189.600006103516}
+BOT 0912 interaction_discovered {"target":"exit"}
+BOT 0924 walk_arrival {"frames":17,"x":6429.61279296875,"y":189.600006103516}
+BOT 0950 phase {"name":"Улица → помощь при аварии → контакт с Люмом"}
+BOT 0951 interaction_discovered {"target":"entry"}
+BOT 0984 interaction_discovered {"target":"tattoo_entry"}
+BOT 1378 ground_leg_end {"dead":false,"shots_attempted":4,"x":1618.44958496094}
+BOT 1482 phase {"name":"Правая дверь → салон → выбрать и нанести"}
+BOT 1706 walk_arrival {"frames":224,"x":686.3662109375,"y":616.924194335938}
+BOT 1795 walk_arrival {"frames":63,"x":6621.35595703125,"y":189.600006103516}
+BOT 1961 walk_arrival {"frames":62,"x":6758.3251953125,"y":189.53385925293}
+BOT 2013 phase {"name":"Мишень: отдельное действие разреза, реакция Авроры"}
+BOT 2117 walk_arrival {"frames":104,"x":316.194458007812,"y":616.924133300781}
+BOT 2245 phase {"name":"Исследовать источник записи у салона"}
+BOT 2361 walk_arrival {"frames":116,"x":789.055603027344,"y":616.924133300781}
+BOT 2413 phase {"name":"Вернуться через правую дверь и изучить второй эскиз"}
+BOT 2447 walk_arrival {"frames":34,"x":690.25,"y":616.924133300781}
+BOT 2536 walk_arrival {"frames":63,"x":6621.35595703125,"y":189.600006103516}
+BOT 2614 building_bot_finished {"failures":[],"observations":{"archive_read":true,"arm_mark":true,"bathroom":true,"chair_ui":true,"contact_complete":true,"dead":false,"event_complete":true,"frames":2614,"ink":40.0,"ink_after_cut":40.0,"ink_before_cut":60.0,"message_safe":true,"mirror_preview":true,"no_early_tattoo":true,"noodle_room":true,"one_player":true,"ramen_served":true,"returned_salon":true,"seated":true,"second_sketch_locked":true,"start_bedroom":true,"stood_up":true,"tattoo_applied":true,"tattoo_room":true,"teleports":0}}

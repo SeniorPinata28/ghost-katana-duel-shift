@@ -1,0 +1,126 @@
+{
+  "checks": [
+    {
+      "check": "Full game starts in bedroom, not detached test scene",
+      "pass": true
+    },
+    {
+      "check": "Fresh story progress stays locked outside testing",
+      "pass": true
+    },
+    {
+      "check": "Touch launcher enters integrated test room without quest",
+      "pass": true
+    },
+    {
+      "check": "Entry preserves exactly one existing Player",
+      "pass": true
+    },
+    {
+      "check": "Developer access temporarily enables implemented actions",
+      "pass": true
+    },
+    {
+      "check": "All four executable principles available inside room",
+      "pass": true
+    },
+    {
+      "check": "Save write barrier active during testing",
+      "pass": true
+    },
+    {
+      "check": "Autosave and direct writes cannot alter story disk state",
+      "pass": true
+    },
+    {
+      "check": "Reset cannot delete story save during testing",
+      "pass": true
+    },
+    {
+      "check": "Load cannot tear down active test session",
+      "pass": true
+    },
+    {
+      "check": "Movement tuning changes actual shared Player component",
+      "pass": true
+    },
+    {
+      "check": "Feedback freezes exact player context while typing",
+      "pass": true
+    },
+    {
+      "check": "Builder report contains comment, ability and live tuning",
+      "pass": true
+    },
+    {
+      "check": "Builder report is saved locally",
+      "pass": true
+    },
+    {
+      "check": "Closing feedback resumes test control",
+      "pass": true
+    },
+    {
+      "check": "Test death respawns without losing session snapshot",
+      "pass": true
+    },
+    {
+      "check": "Exit returns to original game room",
+      "pass": true
+    },
+    {
+      "check": "Exit restores original Player and position",
+      "pass": true
+    },
+    {
+      "check": "Story and Lum contact restored; test changes do not leak",
+      "pass": true
+    },
+    {
+      "check": "Developer overrides and ammunition restored",
+      "pass": true
+    },
+    {
+      "check": "Experimental movement settings do not silently change story balance",
+      "pass": true
+    },
+    {
+      "check": "Save writes resume normally after exit",
+      "pass": true
+    },
+    {
+      "check": "Game UI and Tattoo Lab processing restored",
+      "pass": true
+    },
+    {
+      "check": "Repeated entry has consistent selected-ability label",
+      "pass": true
+    },
+    {
+      "check": "Repeated entry labels match reset developer flags",
+      "pass": true
+    },
+    {
+      "check": "Saved test tuning is restored inside the test room",
+      "pass": true
+    },
+    {
+      "check": "Salon door menu can enter test room",
+      "pass": true
+    },
+    {
+      "check": "Salon entry returns to same salon",
+      "pass": true
+    },
+    {
+      "check": "Street quick entry restores street position and camera",
+      "pass": true
+    },
+    {
+      "check": "Scene disposal restores state and removes save barrier",
+      "pass": true
+    }
+  ],
+  "failed": 0,
+  "total": 30
+}

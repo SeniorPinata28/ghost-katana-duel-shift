@@ -1,0 +1,63 @@
+# Файлы сборки относительно 16.8 BUILDING
+
+## Изменённые
+
+- project.godot
+- scripts/autoload/save_manager.gd
+- scripts/autoload/tattoo_manager.gd
+- scripts/interior/room_manager.gd
+- scripts/levels/city_sector_01.gd
+- scripts/player/player_2d.gd
+- scripts/player/player_combat_2d.gd
+- scripts/ui/mobile_controls.gd
+
+## Новые
+
+- 00_START_HERE_XOGOT_RU.md
+- docs/building_16_8/intermediate_visual_pass/aurora.png.import
+- docs/building_16_8/intermediate_visual_pass/bathroom.png.import
+- docs/building_16_8/intermediate_visual_pass/bedroom.png.import
+- docs/building_16_8/intermediate_visual_pass/mirror.png.import
+- docs/building_16_8/intermediate_visual_pass/ramen.png.import
+- docs/building_16_8/intermediate_visual_pass/tattoo.png.import
+- docs/building_16_8/intermediate_visual_pass/workbench.png.import
+- docs/tattoo_lab/ARCHITECTURE_RU.md
+- docs/tattoo_lab/TEST_REPORT_RU.md
+- docs/tattoo_lab/evidence/BUILDING_RULES_TESTS.json
+- docs/tattoo_lab/evidence/lab-final-visual.log
+- docs/tattoo_lab/evidence/lab-release-input.json
+- docs/tattoo_lab/evidence/lab-release-input.log
+- docs/tattoo_lab/evidence/lab-release-race.log
+- docs/tattoo_lab/evidence/lab-release-regression.log
+- docs/tattoo_lab/evidence/lab-release-rules.json
+- docs/tattoo_lab/evidence/lab-release-rules.log
+- docs/tattoo_lab/evidence/lab-release-story.log
+- docs/tattoo_lab/evidence/service-yard.png
+- docs/tattoo_lab/evidence/tattoo-lab-editor.png
+- docs/tattoo_lab/evidence/training.png
+- scenes/abilities/AbilityLab.tscn
+- scenes/abilities/ServiceYard.tscn
+- scripts/abilities/ability_arena.gd
+- scripts/abilities/ability_arena.gd.uid
+- scripts/abilities/ability_effect.gd
+- scripts/abilities/ability_effect.gd.uid
+- scripts/abilities/ability_rules.gd
+- scripts/abilities/ability_rules.gd.uid
+- scripts/abilities/ability_runtime.gd
+- scripts/abilities/ability_runtime.gd.uid
+- scripts/abilities/lum_object.gd
+- scripts/abilities/lum_object.gd.uid
+- scripts/abilities/tattoo_design_preview.gd
+- scripts/abilities/tattoo_lab_ui.gd
+- scripts/abilities/tattoo_lab_ui.gd.uid
+- scripts/abilities/world_interaction.gd
+- scripts/abilities/world_interaction.gd.uid
+- tests/building_rules_test.gd.uid
+- tests/capture_building.gd.uid
+- tests/capture_tattoo_lab.gd
+- tests/capture_tattoo_lab.tscn
+- tests/save_restart_probe.gd.uid
+- tests/tattoo_lab_input_bot.gd
+- tests/tattoo_lab_input_bot.tscn
+- tests/tattoo_lab_rules_test.gd
+- tests/tattoo_lab_rules_test.tscn

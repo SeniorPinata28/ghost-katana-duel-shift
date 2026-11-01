@@ -1,0 +1,35 @@
+{
+  "changed": [
+    "scripts/world/tattoo_studio_station.gd",
+    "tests/canon_rules_test.gd",
+    "project.godot",
+    "tests/canon_story_bot.gd",
+    "scripts/autoload/tattoo_manager.gd",
+    "scripts/autoload/save_manager.gd",
+    "README_CANON_RU.md",
+    "scripts/levels/city_sector_01.gd",
+    "scripts/world/tattoo_practice_target.gd",
+    "scripts/player/player_2d.gd"
+  ],
+  "new": [
+    "docs/story/HISTORICAL_README_16_7.md",
+    "docs/story/IMPLEMENTATION_16_8_RU.md",
+    "docs/story/SOURCE_MANIFEST_16_8.json",
+    "docs/story/verification_16_8/CANON_PLAYTEST.json",
+    "docs/story/verification_16_8/CANON_RULES_TESTS.json",
+    "docs/story/verification_16_8/route168-arm.png",
+    "docs/story/verification_16_8/route168-salon.png",
+    "resources/tattoos/hand_anchors.json",
+    "scripts/player/tattoo_arm_mark.gd",
+    "scripts/player/tattoo_arm_mark.gd.uid",
+    "scripts/world/story_route_168.gd",
+    "scripts/world/story_route_168.gd.uid",
+    "tests/canon_rules_test.gd.uid",
+    "tests/canon_story_bot.gd.uid",
+    "tests/capture_route_168.gd",
+    "tests/capture_route_168.tscn"
+  ],
+  "preserved": "selection, arm overlay, anomaly flags, archive clue, finite ink, spatial cut and legacy migrations",
+  "base_sha256": "6889b46af3fd12911f1b1ccd6700eebb65a934dd38174156c7d00e368a84f85b",
+  "donor_sha256": "af32be739d809b13c96b54de8cf3d44e88849e4328c3bf4cb697b46165499d62"
+}

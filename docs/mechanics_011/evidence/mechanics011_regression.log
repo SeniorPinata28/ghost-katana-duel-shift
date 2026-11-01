@@ -1,0 +1,23 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS All standard and tattoo actions exist outside dynamic input setup
+PASS Three buffered fist hits deal 0.3 + 0.3 + 0.9 HP without energy shots
+PASS Enemies and training targets never become grab ledges
+PASS Fist combo leaves no pending hit
+PASS Targets with fractional remaining HP remain valid for abilities
+PASS Base dash stays available at zero charge after movement tattoo
+PASS Releasing one of two fingers does not cancel the held action
+PASS Final finger release clears the action
+PASS App focus loss releases all held touch actions
+PASS Touch hitboxes stay in bounds and do not overlap at three sizes and both hands
+PASS Direct tattoo selector pauses the world while reading
+PASS Direct tattoo choice resumes gameplay with selected ability
+PASS A free world touch begins drawing a spatial cut
+PASS Unrelated finger release cannot finish another finger's cut
+PASS Drawing ends only with its owning finger
+PASS Clone is a real colliding combat body
+PASS Enemy projectile damages a neon clone
+PASS Clone dies from enemy damage without a lifespan timeout
+PASS Death clears modes and transient catalogue effects
+PASS New mechanics preserve test isolation and single Player
+MECHANICS011 RESULTS 20/20

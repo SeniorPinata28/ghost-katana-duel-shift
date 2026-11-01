@@ -1,0 +1,146 @@
+{
+  "checks": [
+    {
+      "check": "Build starts directly on hero test floor",
+      "pass": true
+    },
+    {
+      "check": "Developer testing is enabled without quests",
+      "pass": true
+    },
+    {
+      "check": "Exactly one Player in developer scene",
+      "pass": true
+    },
+    {
+      "check": "All executable principles already unlocked",
+      "pass": true
+    },
+    {
+      "check": "Keyboard down enters crouch",
+      "pass": true
+    },
+    {
+      "check": "Crouch shrinks actual collision to 40",
+      "pass": true
+    },
+    {
+      "check": "Crouch holds stable crouching pose",
+      "pass": true
+    },
+    {
+      "check": "Release stands with full collision",
+      "pass": true
+    },
+    {
+      "check": "Crouched walking is slower",
+      "pass": true
+    },
+    {
+      "check": "Cannot stand inside low ceiling",
+      "pass": true
+    },
+    {
+      "check": "Automatically stands after leaving ceiling",
+      "pass": true
+    },
+    {
+      "check": "Dedicated touch button enters crouch",
+      "pass": true
+    },
+    {
+      "check": "Touch release exits crouch",
+      "pass": true
+    },
+    {
+      "check": "Ordinary jump still works",
+      "pass": true
+    },
+    {
+      "check": "Dash available without story or application",
+      "pass": true
+    },
+    {
+      "check": "Flight available without story or application",
+      "pass": true
+    },
+    {
+      "check": "Every one of twelve actions selected in one step without blueprint menu",
+      "pass": true
+    },
+    {
+      "check": "Touch ability works with unlimited resource",
+      "pass": true
+    },
+    {
+      "check": "Resource accounting can be enabled for tests",
+      "pass": true
+    },
+    {
+      "check": "Default test mode prevents accidental damage death",
+      "pass": true
+    },
+    {
+      "check": "Tester can sit on chair",
+      "pass": true
+    },
+    {
+      "check": "Standing restores control",
+      "pass": true
+    },
+    {
+      "check": "Two fingers: crouch button survives horizontal joystick movement",
+      "pass": true
+    },
+    {
+      "check": "Two-finger release clears crouch without stuck input",
+      "pass": true
+    },
+    {
+      "check": "Releasing downward joystick preserves held crouch button",
+      "pass": true
+    },
+    {
+      "check": "Releasing final down-input owner restores standing",
+      "pass": true
+    },
+    {
+      "check": "Barrier placed for combination test",
+      "pass": true
+    },
+    {
+      "check": "Selecting another ability preserves active effect",
+      "pass": true
+    },
+    {
+      "check": "Existing blast prototype is unlocked for developer",
+      "pass": true
+    },
+    {
+      "check": "Test projectile actually flies toward hero",
+      "pass": true
+    },
+    {
+      "check": "Reflection reverses a real moving projectile",
+      "pass": true
+    },
+    {
+      "check": "Unlimited mode message does not claim charge was spent",
+      "pass": true
+    },
+    {
+      "check": "Accident reaction ends after 0.65 seconds",
+      "pass": true
+    },
+    {
+      "check": "Contact completes near core without indefinite button hold",
+      "pass": true
+    },
+    {
+      "check": "Injury animation is not looped",
+      "pass": true
+    }
+  ],
+  "failed": 0,
+  "total": 35
+}

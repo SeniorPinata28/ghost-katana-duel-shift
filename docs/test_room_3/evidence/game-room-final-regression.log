@@ -1,0 +1,52 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Legacy 16.7 stays at street checkpoint
+PASS Legacy tattoo, charge and ink stock survive
+PASS Previous prototype detection migrates without replay
+PASS Fresh game starts safely in bedroom
+PASS No tattoo before application
+PASS All room transitions retain one Player and floor
+PASS Room change preserves actual injured state
+PASS Room changes preserve ammunition and charge
+PASS Tattoo chair collision prevents walking through base
+PASS Workbench opens inside TattooRoom
+PASS First drawing is blocked before Lum contact
+PASS Explicit sketch selection is required
+PASS Known first sketch can be selected
+PASS First application is free and preserves ability charge
+PASS Duplicate application is rejected
+PASS Touch ink stabilization consumes exactly one finite sample
+PASS Owned tattoo is visible on hand
+PASS All 13 animation clips synchronize hand anchors and both facings
+PASS Load restores current room with same live Player and charge
+PASS Exit restores street camera and gameplay
+PASS Ordinary J katana deals damage independently with no ink cost
+PASS Dedicated F starts actual preparation
+PASS Spatial cast deals line damage 2 only, costs 20 once
+PASS One cut damages several targets once each
+PASS Successful line triggers arm activation flash
+PASS Reentry into same cut does not repeat damage
+PASS Ability spend is persisted and live charge reloads
+PASS Insufficient resource causes no line and no spend
+PASS Two simultaneous cuts are supported
+PASS Failed third cut neither spends ink nor removes prior trap
+PASS Successful replacement obeys wall and active limit
+PASS Cuts expire after three seconds
+PASS Touch ability button and emulated mouse produce one paid cut
+PASS Room change cancels preparation without spending
+PASS Death during preparation creates no late cut and no spend
+PASS Shooting interrupts spatial preparation without delayed charge or cut
+PASS Room entry clears live cuts instead of freezing them
+PASS Player sits at noodle counter
+PASS Ramen order produces visible serving
+PASS Cancel stands up and restores controls
+PASS Fresh noodle sign is not auto-repaired
+PASS Existing sign repair is preserved
+PASS Electrical sign repair never charges Lum
+PASS Ordinary target hit does not trigger Aurora
+PASS Real cut triggers protected Aurora message without disabling floor
+PASS Repeated trial does not repeat detection alert
+PASS Read message completes event and restores gameplay
+PASS Completed event stays completed after reload
+PASS Future abilities stay unavailable
+RESULT 49 checks; 0 failed

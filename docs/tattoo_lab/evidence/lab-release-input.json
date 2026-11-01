@@ -1,0 +1,84 @@
+{
+  "charge": 82.0,
+  "checks": [
+    {
+      "check": "Ordinary movement from bedroom to door",
+      "pass": true
+    },
+    {
+      "check": "Touch chooses normal bedroom-to-salon transition",
+      "pass": true
+    },
+    {
+      "check": "Keyboard T opens Tattoo Lab at bench",
+      "pass": true
+    },
+    {
+      "check": "Touch drag scrolls editor without changing configuration",
+      "pass": true
+    },
+    {
+      "check": "Touch research unlocks four principles",
+      "pass": true
+    },
+    {
+      "check": "Touch editor creates and installs actual custom scheme",
+      "pass": true
+    },
+    {
+      "check": "Touch enters physical training room",
+      "pass": true
+    },
+    {
+      "check": "Ordinary F applies equipped mechanism tattoo",
+      "pass": true
+    },
+    {
+      "check": "Ordinary training keeps real charge intact",
+      "pass": true
+    },
+    {
+      "check": "One touch activation spends exactly one cost",
+      "pass": true
+    },
+    {
+      "check": "Bot walks through opened gate to objective",
+      "pass": true
+    },
+    {
+      "check": "E collects objective after physically reaching it",
+      "pass": true
+    },
+    {
+      "check": "Ordinary exit returns same Player to salon",
+      "pass": true
+    },
+    {
+      "check": "Normal salon door returns to city",
+      "pass": true
+    },
+    {
+      "check": "Ordinary street interaction enters service yard",
+      "pass": true
+    },
+    {
+      "check": "Same tattoo solves real city episode",
+      "pass": true
+    },
+    {
+      "check": "City application spends saved real charge",
+      "pass": true
+    },
+    {
+      "check": "Ordinary city objective persists completion",
+      "pass": true
+    },
+    {
+      "check": "Input route finishes alive with one Player",
+      "pass": true
+    }
+  ],
+  "failed": 0,
+  "fixture": "post-tutorial save; no teleports after scene load",
+  "total": 19
+}

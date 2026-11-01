@@ -1,0 +1,24 @@
+{
+  "environment": "Godot4.6.3 Linux headless",
+  "checks": {
+    "world005-sector-world005_ability_playtest": 37,
+    "world005-r2-grip_contact_test": 19,
+    "world005-release-hero_test_2": 35,
+    "world005-r2-tattoo_lab_rules_test": 48,
+    "world005-sector-drone_destruction_test": 12,
+    "world005-r2-controls_flight_test": 18,
+    "world005-r2-flight_attack_test": 5,
+    "world005-r2-thunder_patch_test": 20,
+    "world005-final-integrated_room_test": 30,
+    "world005-building-final": 49,
+    "world005-sector-city_sandbox_test": 27,
+    "world005-release-hero003_input_bot": 18,
+    "world005-release-bots_input_walkthrough": 14,
+    "world005-energy_combat_test": 20
+  },
+  "total": 352,
+  "story_bot_frames": 2605,
+  "story_bot_teleports": 0,
+  "race_frames": 120,
+  "ipad_tested": false
+}

@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/aurora_shooter.gd" id="1_shooter"]
+
+[ext_resource type="Texture2D" path="res://assets/enemies/aurora/shooter_idle.png" id="2_texture"]
+
+[sub_resource type="RectangleShape2D" id="EnemyShape"]
+size = Vector2(40, 68)
+
+[node name="Shooter" type="CharacterBody2D"]
+script = ExtResource("1_shooter")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -34)
+shape = SubResource("EnemyShape")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(0, -40)
+scale = Vector2(0.0666667, 0.0666667)
+texture = ExtResource("2_texture")
+region_enabled = true
+region_rect = Rect2(118, 47, 870, 1350)

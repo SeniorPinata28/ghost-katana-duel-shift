@@ -1,0 +1,17 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Broken cell removes the actual image and collision
+PASS World deltas enter the shared versioned save
+PASS Room roundtrip retains destruction and moved props
+PASS Disk reload restores changed cells and moved props
+PASS Defeated real enemy is recorded as dead
+PASS Loading an earlier save recreates the real enemy with saved HP
+PASS Boss armor, phase, HP and AI target are restored together
+PASS Earlier save recreates a defeated boss with one visual and restored phase
+PASS Old format migrates to schema 5 with world state
+PASS World destruction during a test cannot write story save
+PASS Test exit restores pre-test world before allowing saves
+PASS Fresh city construction restores destruction using stable cell IDs
+PASS Fresh city construction restores the physical prop position
+PASS World reconstruction keeps exactly one Player
+WORLD_STATE011 RESULTS 14/14

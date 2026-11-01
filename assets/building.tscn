@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_building"]
+size = Vector2(512, 320)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_roof"]
+size = Vector2(512, 24)
+
+[node name="Building" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -160)
+
+[node name="CollisionShape2D_Walls" type="CollisionShape2D" parent="."]
+position = Vector2(0, -160)
+shape = SubResource("RectangleShape2D_building")
+
+[node name="CollisionShape2D_Roof" type="CollisionShape2D" parent="."]
+position = Vector2(0, -326)
+shape = SubResource("RectangleShape2D_roof")

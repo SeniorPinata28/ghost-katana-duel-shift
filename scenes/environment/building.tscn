@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://2q5hohc3jutt"]
+
+[ext_resource type="Texture2D" uid="uid://dbyy3tjf10uis" path="res://assets/home.png.png" id="1_m7ok4"]
+[ext_resource type="Script" uid="uid://tmniiaj6o6sf" path="res://scenes/environment_entrance.gd" id="2_y48e1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0mpse"]
+size = Vector2(285, 25.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x3g7w"]
+size = Vector2(249, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ft5pc"]
+size = Vector2(147, 240)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m7ok4"]
+size = Vector2(152, 100.5)
+
+[node name="Building" type="StaticBody2D" unique_id=2074461344]
+metadata/_edit_horizontal_guides_ = [-1488.0]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1231677506]
+position = Vector2(31.999973, -7.999962)
+scale = Vector2(0.8499157, 0.88403153)
+texture = ExtResource("1_m7ok4")
+
+[node name="RoofTop" type="CollisionShape2D" parent="." unique_id=1144782468]
+position = Vector2(-80, -43.375)
+shape = SubResource("RectangleShape2D_0mpse")
+
+[node name="RoofLower" type="CollisionShape2D" parent="." unique_id=1250185993]
+position = Vector2(168, 176)
+shape = SubResource("RectangleShape2D_x3g7w")
+
+[node name="RoofLower2" type="CollisionShape2D" parent="." unique_id=1772406419]
+position = Vector2(184, 344)
+shape = SubResource("RectangleShape2D_x3g7w")
+
+[node name="Entrance" type="Area2D" parent="." unique_id=939750645]
+position = Vector2(-818.5325, -1228.3005)
+script = ExtResource("2_y48e1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Entrance" unique_id=588497537]
+position = Vector2(740.0325, 1748.3005)
+shape = SubResource("RectangleShape2D_ft5pc")
+
+[node name="NeonLamp" type="CollisionShape2D" parent="." unique_id=1731257159]
+position = Vector2(-292, 349.75)
+shape = SubResource("RectangleShape2D_m7ok4")

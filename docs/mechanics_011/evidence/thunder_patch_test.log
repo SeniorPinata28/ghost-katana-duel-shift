@@ -1,0 +1,22 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Story does not auto-grant new developer power
+PASS Thunder card exists in shared palette
+PASS Touch selects Thunder without complex editor
+PASS No enemy: no activation or cooldown
+PASS Runtime activates adapted ability
+PASS Repeat activation rejected during active chain
+PASS Chain hits only three nearest enemies once
+PASS Completion unlocks movement and restores collision exceptions
+PASS Developer ability does not invent resource cost
+PASS Cooldown rejects immediate repeated use
+PASS Wall blocks target acquisition
+PASS Can start again after reset cooldown
+PASS Deleted target cancels safely
+PASS Room transition cancels chain
+PASS Death stops chain
+PASS Existing F/ability action triggers Thunder
+PASS Existing on-screen ability button activates Thunder via touch
+PASS Selecting old power works independently
+PASS Exit restores game and stops new ability
+PASS Developer patch does not change saved story

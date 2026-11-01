@@ -1,0 +1,37 @@
+{
+  "date_utc": "2026-10-22T15:13:10.283071+00:00",
+  "fresh_extraction_import": "PASS",
+  "game_and_asset_files_match": 604,
+  "archive_tests": [
+    {
+      "test": "building_story_bot",
+      "exit": 0,
+      "pass_lines": 0,
+      "failures": [],
+      "summary": [
+        "BOT 2629 building_bot_finished {\"failures\":[],\"observations\":{\"archive_read\":true,\"arm_mark\":true,\"bathroom\":true,\"chair_ui\":true,\"contact_complete\":true,\"dead\":false,\"event_complete\":true,\"frames\":2629,\"ink\":40.0,\"ink_after_cut\":60.0,\"ink_before_cut\":60.0,\"message_safe\":true,\"mirror_preview\":true,\"no_early_tattoo\":true,\"noodle_room\":true,\"one_player\":true,\"ramen_served\":true,\"returned_salon\":true,\"seated\":true,\"second_sketch_locked\":true,\"start_bedroom\":true,\"stood_up\":true,\"tattoo_applied\":true,\"tattoo_room\":true,\"teleports\":0}}"
+      ]
+    },
+    {
+      "test": "tattoo_catalog_test",
+      "exit": 0,
+      "pass_lines": 31,
+      "failures": [],
+      "summary": [
+        "RESULT 31 checks; 0 failed"
+      ]
+    },
+    {
+      "test": "world_state011_test",
+      "exit": 0,
+      "pass_lines": 14,
+      "failures": [],
+      "summary": [
+        "WORLD_STATE011 RESULTS 14/14"
+      ]
+    }
+  ],
+  "race_startup_120_frames": "PASS",
+  "device_verified": false,
+  "note": "Final metadata and reports were added after the extraction check; delivered game sources, scenes, resources and assets match the tested extraction byte for byte."
+}

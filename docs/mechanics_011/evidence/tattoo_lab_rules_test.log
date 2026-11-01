@@ -1,0 +1,51 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Fresh save starts in bedroom
+PASS Locked principles cannot compile
+PASS Research blocked away from bench and before story
+PASS Tattoo Lab opens at actual workbench
+PASS Research blocked before Lum contact and training
+PASS Four principles unlock through existing story prerequisites
+PASS Catalogue covers all sixteen principles; four are executable
+PASS All twelve operations compile with compatible targets/forms
+PASS Spatial cut cannot target self
+PASS Unsupported action/modifier is rejected
+PASS Non-finite parameters rejected
+PASS Power increases charge cost
+PASS Visual drawing does not increase power or cost
+PASS Custom blueprint saves at workbench
+PASS Blueprint revisions preserve previous configuration
+PASS Applying saved version installs first custom tattoo
+PASS New revision does not silently mutate installed tattoo
+PASS Training uses one Player with working floor
+PASS Training has independent test budget
+PASS Actual operation: cut
+PASS Actual operation: snare
+PASS Actual operation: impulse
+PASS Actual operation: toggle
+PASS Actual operation: repair
+PASS Actual operation: jam
+PASS Actual operation: dampen
+PASS Actual operation: reflect
+PASS Actual operation: barrier
+PASS Actual operation: guard
+PASS Actual operation: step
+PASS Actual operation: dash
+PASS Training never consumes story charge
+PASS Boundary damages target once, not each physics tick
+PASS Delayed effect does not act before delay
+PASS Delayed effect activates after delay
+PASS Contact trap arms without touching distant object
+PASS Armed trap reacts to compatible object entering its area
+PASS Two different abilities combine on same movable object
+PASS No compatible point target: no charge spent
+PASS Insufficient charge rejects cast
+PASS Room transition cancels preparation and removes effects
+PASS Different build opens same gate: mechanics
+PASS Different build opens same gate: kinetic
+PASS Different build opens same gate: space
+PASS Active effect limit rejects fifth effect without spending
+PASS UI cannot save through invalid station
+PASS Blueprint versions and installed tattoo survive actual disk reload
+PASS Disk reload never duplicates Player
+RESULT 48 checks; 0 failed

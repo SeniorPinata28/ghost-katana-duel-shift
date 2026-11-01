@@ -1,0 +1,16 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Touch opens integrated room with save barrier
+PASS Same single Player after UI entry
+PASS Touch opens ability palette
+PASS Touch selects Thunder card
+PASS Live targets created by on-screen button
+PASS Live target actually moves before attack
+PASS Hero walks toward moving target through mobile stick
+PASS Ordinary movement reaches ability acquisition range
+PASS Mobile ability button deals actual damage to moving target
+PASS Chain ends and releases hero control
+PASS Story disk remains unchanged during test
+PASS Return button restores bedroom and removes write barrier
+PASS Return preserves original single Player
+PASS Story save unchanged after UI exit

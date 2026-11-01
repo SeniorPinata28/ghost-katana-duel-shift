@@ -1,0 +1,198 @@
+{
+  "checks": [
+    {
+      "check": "Fresh save starts in bedroom",
+      "pass": true
+    },
+    {
+      "check": "Locked principles cannot compile",
+      "pass": true
+    },
+    {
+      "check": "Research blocked away from bench and before story",
+      "pass": true
+    },
+    {
+      "check": "Tattoo Lab opens at actual workbench",
+      "pass": true
+    },
+    {
+      "check": "Research blocked before Lum contact and training",
+      "pass": true
+    },
+    {
+      "check": "Four principles unlock through existing story prerequisites",
+      "pass": true
+    },
+    {
+      "check": "Catalogue covers all sixteen principles; four are executable",
+      "pass": true
+    },
+    {
+      "check": "All twelve operations compile with compatible targets/forms",
+      "pass": true
+    },
+    {
+      "check": "Spatial cut cannot target self",
+      "pass": true
+    },
+    {
+      "check": "Unsupported action/modifier is rejected",
+      "pass": true
+    },
+    {
+      "check": "Non-finite parameters rejected",
+      "pass": true
+    },
+    {
+      "check": "Power increases charge cost",
+      "pass": true
+    },
+    {
+      "check": "Visual drawing does not increase power or cost",
+      "pass": true
+    },
+    {
+      "check": "Custom blueprint saves at workbench",
+      "pass": true
+    },
+    {
+      "check": "Blueprint revisions preserve previous configuration",
+      "pass": true
+    },
+    {
+      "check": "Applying saved version installs first custom tattoo",
+      "pass": true
+    },
+    {
+      "check": "New revision does not silently mutate installed tattoo",
+      "pass": true
+    },
+    {
+      "check": "Training uses one Player with working floor",
+      "pass": true
+    },
+    {
+      "check": "Training has independent test budget",
+      "pass": true
+    },
+    {
+      "check": "Actual operation: cut",
+      "pass": true
+    },
+    {
+      "check": "Actual operation: snare",
+      "pass": true
+    },
+    {
+      "check": "Actual operation: impulse",
+      "pass": true
+    },
+    {
+      "check": "Actual operation: toggle",
+      "pass": true
+    },
+    {
+      "check": "Actual operation: repair",
+      "pass": true
+    },
+    {
+      "check": "Actual operation: jam",
+      "pass": true
+    },
+    {
+      "check": "Actual operation: dampen",
+      "pass": true
+    },
+    {
+      "check": "Actual operation: reflect",
+      "pass": true
+    },
+    {
+      "check": "Actual operation: barrier",
+      "pass": true
+    },
+    {
+      "check": "Actual operation: guard",
+      "pass": true
+    },
+    {
+      "check": "Actual operation: step",
+      "pass": true
+    },
+    {
+      "check": "Actual operation: dash",
+      "pass": true
+    },
+    {
+      "check": "Training never consumes story charge",
+      "pass": true
+    },
+    {
+      "check": "Boundary damages target once, not each physics tick",
+      "pass": true
+    },
+    {
+      "check": "Delayed effect does not act before delay",
+      "pass": true
+    },
+    {
+      "check": "Delayed effect activates after delay",
+      "pass": true
+    },
+    {
+      "check": "Contact trap arms without touching distant object",
+      "pass": true
+    },
+    {
+      "check": "Armed trap reacts to compatible object entering its area",
+      "pass": true
+    },
+    {
+      "check": "Two different abilities combine on same movable object",
+      "pass": true
+    },
+    {
+      "check": "No compatible point target: no charge spent",
+      "pass": true
+    },
+    {
+      "check": "Insufficient charge rejects cast",
+      "pass": true
+    },
+    {
+      "check": "Room transition cancels preparation and removes effects",
+      "pass": true
+    },
+    {
+      "check": "Different build opens same gate: mechanics",
+      "pass": true
+    },
+    {
+      "check": "Different build opens same gate: kinetic",
+      "pass": true
+    },
+    {
+      "check": "Different build opens same gate: space",
+      "pass": true
+    },
+    {
+      "check": "Active effect limit rejects fifth effect without spending",
+      "pass": true
+    },
+    {
+      "check": "UI cannot save through invalid station",
+      "pass": true
+    },
+    {
+      "check": "Blueprint versions and installed tattoo survive actual disk reload",
+      "pass": true
+    },
+    {
+      "check": "Disk reload never duplicates Player",
+      "pass": true
+    }
+  ],
+  "failed": 0,
+  "total": 48
+}

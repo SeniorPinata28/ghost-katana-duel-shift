@@ -1,0 +1,8 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Actual katana contact in flight deals multiplied damage
+PASS Attack retains wing visual
+PASS Flight blast reaches 220px and deals4 HP
+PASS Flight blast cannot damage target through wall
+PASS Flight does not overwrite runtime dash velocity
+FLIGHT_ATTACK failures=0

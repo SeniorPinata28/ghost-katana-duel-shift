@@ -1,0 +1,2739 @@
+{
+  "events": [
+    {
+      "detail": {
+        "name": "Спальня → ванная → зеркало → спальня"
+      },
+      "event": "phase",
+      "frame": 0,
+      "seconds": 0.0
+    },
+    {
+      "detail": {
+        "target": "bedroom_door"
+      },
+      "event": "interaction_discovered",
+      "frame": 58,
+      "seconds": 0.966666666666667
+    },
+    {
+      "detail": {
+        "frames": 52,
+        "x": 6755.52490234375,
+        "y": 189.53385925293
+      },
+      "event": "walk_arrival",
+      "frame": 70,
+      "seconds": 1.16666666666667
+    },
+    {
+      "detail": {
+        "target": "dialogue"
+      },
+      "event": "interaction_discovered",
+      "frame": 83,
+      "seconds": 1.38333333333333
+    },
+    {
+      "detail": {
+        "target": "bathroom_exit"
+      },
+      "event": "interaction_discovered",
+      "frame": 109,
+      "seconds": 1.81666666666667
+    },
+    {
+      "detail": {
+        "target": "mirror"
+      },
+      "event": "interaction_discovered",
+      "frame": 131,
+      "seconds": 2.18333333333333
+    },
+    {
+      "detail": {
+        "frames": 20,
+        "x": 6646.38232421875,
+        "y": 189.600006103516
+      },
+      "event": "walk_arrival",
+      "frame": 142,
+      "seconds": 2.36666666666667
+    },
+    {
+      "detail": {
+        "frames": 20,
+        "x": 6678.0,
+        "y": 189.600006103516
+      },
+      "event": "walk_arrival",
+      "frame": 240,
+      "seconds": 4.0
+    },
+    {
+      "detail": {
+        "frames": 52,
+        "x": 6755.52490234375,
+        "y": 189.53385925293
+      },
+      "event": "walk_arrival",
+      "frame": 318,
+      "seconds": 5.3
+    },
+    {
+      "detail": {
+        "target": "tattoo_door"
+      },
+      "event": "interaction_discovered",
+      "frame": 357,
+      "seconds": 5.95
+    },
+    {
+      "detail": {
+        "name": "Салон до контакта: кресло и закрытый рисунок"
+      },
+      "event": "phase",
+      "frame": 370,
+      "seconds": 6.16666666666667
+    },
+    {
+      "detail": {
+        "target": "pigments"
+      },
+      "event": "interaction_discovered",
+      "frame": 396,
+      "seconds": 6.6
+    },
+    {
+      "detail": {
+        "target": "workbench"
+      },
+      "event": "interaction_discovered",
+      "frame": 417,
+      "seconds": 6.95
+    },
+    {
+      "detail": {
+        "target": "chair"
+      },
+      "event": "interaction_discovered",
+      "frame": 435,
+      "seconds": 7.25
+    },
+    {
+      "detail": {
+        "frames": 77,
+        "x": 6583.3017578125,
+        "y": 189.600006103516
+      },
+      "event": "walk_arrival",
+      "frame": 447,
+      "seconds": 7.45
+    },
+    {
+      "detail": {
+        "frames": 77,
+        "x": 6758.3251953125,
+        "y": 189.53385925293
+      },
+      "event": "walk_arrival",
+      "frame": 602,
+      "seconds": 10.0333333333333
+    },
+    {
+      "detail": {
+        "name": "Лапшичная: сесть, поговорить, заказать рамен и встать"
+      },
+      "event": "phase",
+      "frame": 654,
+      "seconds": 10.9
+    },
+    {
+      "detail": {
+        "target": "seat"
+      },
+      "event": "interaction_discovered",
+      "frame": 688,
+      "seconds": 11.4666666666667
+    },
+    {
+      "detail": {
+        "frames": 49,
+        "x": 6553.79541015625,
+        "y": 189.600006103516
+      },
+      "event": "walk_arrival",
+      "frame": 703,
+      "seconds": 11.7166666666667
+    },
+    {
+      "detail": {
+        "frames": 48,
+        "x": 6452.875,
+        "y": 189.600006103516
+      },
+      "event": "walk_arrival",
+      "frame": 881,
+      "seconds": 14.6833333333333
+    },
+    {
+      "detail": {
+        "target": "exit"
+      },
+      "event": "interaction_discovered",
+      "frame": 912,
+      "seconds": 15.2
+    },
+    {
+      "detail": {
+        "frames": 17,
+        "x": 6429.61279296875,
+        "y": 189.600006103516
+      },
+      "event": "walk_arrival",
+      "frame": 924,
+      "seconds": 15.4
+    },
+    {
+      "detail": {
+        "name": "Улица → помощь при аварии → контакт с Люмом"
+      },
+      "event": "phase",
+      "frame": 950,
+      "seconds": 15.8333333333333
+    },
+    {
+      "detail": {
+        "target": "entry"
+      },
+      "event": "interaction_discovered",
+      "frame": 951,
+      "seconds": 15.85
+    },
+    {
+      "detail": {
+        "target": "tattoo_entry"
+      },
+      "event": "interaction_discovered",
+      "frame": 984,
+      "seconds": 16.4
+    },
+    {
+      "detail": {
+        "dead": false,
+        "shots_attempted": 4,
+        "x": 1618.44958496094
+      },
+      "event": "ground_leg_end",
+      "frame": 1369,
+      "seconds": 22.8166666666667
+    },
+    {
+      "detail": {
+        "name": "Правая дверь → салон → выбрать и нанести"
+      },
+      "event": "phase",
+      "frame": 1473,
+      "seconds": 24.55
+    },
+    {
+      "detail": {
+        "frames": 224,
+        "x": 686.3662109375,
+        "y": 616.924133300781
+      },
+      "event": "walk_arrival",
+      "frame": 1697,
+      "seconds": 28.2833333333333
+    },
+    {
+      "detail": {
+        "frames": 63,
+        "x": 6621.35595703125,
+        "y": 189.600006103516
+      },
+      "event": "walk_arrival",
+      "frame": 1786,
+      "seconds": 29.7666666666667
+    },
+    {
+      "detail": {
+        "frames": 62,
+        "x": 6758.3251953125,
+        "y": 189.53385925293
+      },
+      "event": "walk_arrival",
+      "frame": 1952,
+      "seconds": 32.5333333333333
+    },
+    {
+      "detail": {
+        "name": "Мишень: отдельное действие разреза, реакция Авроры"
+      },
+      "event": "phase",
+      "frame": 2004,
+      "seconds": 33.4
+    },
+    {
+      "detail": {
+        "frames": 104,
+        "x": 316.194458007812,
+        "y": 616.924133300781
+      },
+      "event": "walk_arrival",
+      "frame": 2108,
+      "seconds": 35.1333333333333
+    },
+    {
+      "detail": {
+        "name": "Исследовать источник записи у салона"
+      },
+      "event": "phase",
+      "frame": 2236,
+      "seconds": 37.2666666666667
+    },
+    {
+      "detail": {
+        "frames": 116,
+        "x": 789.055603027344,
+        "y": 616.924133300781
+      },
+      "event": "walk_arrival",
+      "frame": 2352,
+      "seconds": 39.2
+    },
+    {
+      "detail": {
+        "name": "Вернуться через правую дверь и изучить второй эскиз"
+      },
+      "event": "phase",
+      "frame": 2404,
+      "seconds": 40.0666666666667
+    },
+    {
+      "detail": {
+        "frames": 34,
+        "x": 690.25,
+        "y": 616.924133300781
+      },
+      "event": "walk_arrival",
+      "frame": 2438,
+      "seconds": 40.6333333333333
+    },
+    {
+      "detail": {
+        "frames": 63,
+        "x": 6621.35595703125,
+        "y": 189.600006103516
+      },
+      "event": "walk_arrival",
+      "frame": 2527,
+      "seconds": 42.1166666666667
+    },
+    {
+      "detail": {
+        "failures": [],
+        "observations": {
+          "archive_read": true,
+          "arm_mark": true,
+          "bathroom": true,
+          "chair_ui": true,
+          "contact_complete": true,
+          "dead": false,
+          "event_complete": true,
+          "frames": 2605,
+          "ink": 40.0,
+          "ink_after_cut": 40.0,
+          "ink_before_cut": 60.0,
+          "message_safe": true,
+          "mirror_preview": true,
+          "no_early_tattoo": true,
+          "noodle_room": true,
+          "one_player": true,
+          "ramen_served": true,
+          "returned_salon": true,
+          "seated": true,
+          "second_sketch_locked": true,
+          "start_bedroom": true,
+          "stood_up": true,
+          "tattoo_applied": true,
+          "tattoo_room": true,
+          "teleports": 0
+        }
+      },
+      "event": "building_bot_finished",
+      "frame": 2605,
+      "seconds": 43.4166666666667
+    }
+  ],
+  "failures": [],
+  "observations": {
+    "archive_read": true,
+    "arm_mark": true,
+    "bathroom": true,
+    "chair_ui": true,
+    "contact_complete": true,
+    "dead": false,
+    "event_complete": true,
+    "frames": 2605,
+    "ink": 40.0,
+    "ink_after_cut": 40.0,
+    "ink_before_cut": 60.0,
+    "message_safe": true,
+    "mirror_preview": true,
+    "no_early_tattoo": true,
+    "noodle_room": true,
+    "one_player": true,
+    "ramen_served": true,
+    "returned_salon": true,
+    "seated": true,
+    "second_sketch_locked": true,
+    "start_bedroom": true,
+    "stood_up": true,
+    "tattoo_applied": true,
+    "tattoo_room": true,
+    "teleports": 0
+  },
+  "path": [
+    {
+      "frame": 10,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6640.0,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 20,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6641.75,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 30,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6665.63427734375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 40,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6690.38525390625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 50,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6715.13623046875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 60,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6739.88720703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 70,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6755.52490234375,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 80,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6755.52490234375,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 90,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6755.52490234375,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 100,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6755.52490234375,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 110,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6678.0,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 120,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6678.0,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 130,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6662.26611328125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 140,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6646.38232421875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 150,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6646.38232421875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 160,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6646.38232421875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 170,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6646.38232421875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 180,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6646.38232421875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 190,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6646.38232421875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 200,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6646.38232421875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 210,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6646.38232421875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 220,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6646.38232421875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 230,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6667.06640625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 240,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6678.0,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 250,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6678.0,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 260,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6640.0,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 270,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6645.83349609375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 280,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6670.58447265625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 290,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6695.33544921875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 300,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6720.08642578125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 310,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6744.83740234375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 320,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6755.52490234375,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 330,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6755.52490234375,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 340,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6755.52490234375,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 350,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6755.52490234375,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 360,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6756.0,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 370,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Спальня → ванная → зеркало → спальня",
+      "x": 6756.0,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 380,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6735.31591796875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 390,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6710.56494140625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 400,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6685.81396484375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 410,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6661.06298828125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 420,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6636.31201171875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 430,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6611.56103515625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 440,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6586.81005859375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 450,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6583.3017578125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 460,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6583.3017578125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 470,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6583.3017578125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 480,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6583.3017578125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 490,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6583.3017578125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 500,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6583.3017578125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 510,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6583.3017578125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 520,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6583.3017578125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 530,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6591.6103515625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 540,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6616.361328125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 550,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6641.1123046875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 560,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6665.86328125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 570,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6690.6142578125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 580,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6715.365234375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 590,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6740.1162109375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 600,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6758.3251953125,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 610,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6758.3251953125,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 620,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6758.3251953125,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 630,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6758.3251953125,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 640,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6758.3251953125,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 650,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Салон до контакта: кресло и закрытый рисунок",
+      "x": 6450.39990234375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 660,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6461.18359375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 670,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6485.9345703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 680,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6510.685546875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 690,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6535.4365234375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 700,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6553.79541015625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 710,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6553.79541015625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 720,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6553.79541015625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 730,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6553.79541015625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 740,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6553.79541015625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 750,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6553.79541015625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 760,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6553.79541015625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 770,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6553.79541015625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 780,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6553.79541015625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 790,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6553.79541015625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 800,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6553.79541015625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 810,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6553.79541015625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 820,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6553.79541015625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 830,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6553.79541015625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 840,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6540.53662109375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 850,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6515.78564453125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 860,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6491.03466796875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 870,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6466.28369140625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 880,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6452.875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 890,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6452.875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 900,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6452.875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 910,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6449.375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 920,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6429.61279296875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 930,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 6429.61279296875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 940,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 510.0,
+      "y": 617.0
+    },
+    {
+      "frame": 950,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Лапшичная: сесть, поговорить, заказать рамен и встать",
+      "x": 510.0,
+      "y": 617.0
+    },
+    {
+      "frame": 960,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 539.833190917969,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 970,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 584.833190917969,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 980,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 629.833190917969,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 990,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 674.833190917969,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1000,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 719.833190917969,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1010,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 755.041564941406,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1020,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 755.624877929688,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1030,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 755.624877929688,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1040,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 755.624877929688,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1050,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 755.624877929688,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1060,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 755.624877929688,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1070,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 755.624877929688,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1080,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 755.624877929688,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1090,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 755.624877929688,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1100,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 755.624877929688,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1110,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 755.624877929688,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1120,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 755.624877929688,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1130,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 755.624877929688,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1140,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 755.624877929688,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 1150,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 767.874877929688,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1160,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 812.458190917969,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1170,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 857.458190917969,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1180,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 902.458190917969,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1190,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 947.458190917969,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1200,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 992.458190917969,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1210,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1037.45825195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1220,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1082.45825195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1230,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1127.45825195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1240,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1172.45825195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1250,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1217.45825195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1260,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1262.45825195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1270,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1307.45825195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1280,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1337.58813476562,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1290,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1351.98754882812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1300,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1366.38696289062,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1310,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1380.78637695312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1320,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1413.1162109375,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1330,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1458.1162109375,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1340,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1503.1162109375,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1350,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1548.1162109375,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1360,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1577.94958496094,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1370,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1622.29675292969,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1380,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1631.7412109375,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1390,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1631.7412109375,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1400,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1631.7412109375,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1410,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1631.7412109375,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1420,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1631.7412109375,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1430,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1631.7412109375,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1440,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1631.7412109375,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1450,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1631.7412109375,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1460,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1631.7412109375,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1470,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Улица → помощь при аварии → контакт с Люмом",
+      "x": 1631.7412109375,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1480,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 1615.40783691406,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1490,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 1570.40783691406,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1500,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 1525.40783691406,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1510,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 1480.40783691406,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1520,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 1435.40783691406,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1530,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 1390.40783691406,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1540,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 1345.40783691406,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1550,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 1300.40783691406,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1560,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 1255.40783691406,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1570,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 1210.40783691406,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1580,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 1165.40783691406,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1590,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 1120.40783691406,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1600,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 1075.40783691406,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1610,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 1030.40783691406,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1620,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 985.407836914062,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1630,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 940.407836914062,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1640,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 895.407836914062,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1650,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 850.407836914062,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1660,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 805.407836914062,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1670,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 760.407836914062,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1680,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 715.407836914062,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1690,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 685.449523925781,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1700,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 686.3662109375,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1710,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6756.0,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1720,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6756.0,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1730,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6742.7412109375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1740,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6717.990234375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1750,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6693.2392578125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1760,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6668.48828125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1770,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6643.7373046875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1780,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6622.9033203125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1790,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1800,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1810,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1820,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1830,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1840,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1850,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1860,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1870,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1880,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1890,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1900,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6642.0400390625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1910,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6666.791015625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1920,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6691.5419921875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1930,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6716.29296875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1940,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6741.0439453125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 1950,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6758.3251953125,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 1960,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6758.3251953125,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 1970,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6758.3251953125,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 1980,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6758.3251953125,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 1990,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 6758.3251953125,
+      "y": 189.53385925293
+    },
+    {
+      "frame": 2000,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Правая дверь → салон → выбрать и нанести",
+      "x": 730.0,
+      "y": 617.0
+    },
+    {
+      "frame": 2010,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 717.75,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 2020,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 673.166687011719,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 2030,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 628.166687011719,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 2040,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 583.166687011719,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 2050,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 538.166687011719,
+      "y": 616.925231933594
+    },
+    {
+      "frame": 2060,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 493.166687011719,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2070,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 448.166687011719,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2080,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 403.166687011719,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2090,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 358.166687011719,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2100,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 319.694458007812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2110,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 314.444458007812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2120,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 313.930572509766,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2130,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 313.930572509766,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2140,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 313.930572509766,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2150,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 313.930572509766,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2160,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 313.930572509766,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2170,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 313.930572509766,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2180,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 313.930572509766,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2190,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 313.930572509766,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2200,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 313.930572509766,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2210,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 313.930572509766,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2220,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 313.930572509766,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2230,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Мишень: отдельное действие разреза, реакция Авроры",
+      "x": 313.930572509766,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2240,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 319.763916015625,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2250,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 361.763916015625,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2260,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 406.763916015625,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2270,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 451.763916015625,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2280,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 496.763916015625,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2290,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 541.763916015625,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2300,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 586.763916015625,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2310,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 631.763916015625,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2320,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 676.763916015625,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2330,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 721.763916015625,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2340,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 766.763916015625,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2350,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 789.055603027344,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2360,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 789.055603027344,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2370,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 789.055603027344,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2380,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 789.055603027344,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2390,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 789.055603027344,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2400,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Исследовать источник записи у салона",
+      "x": 789.055603027344,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2410,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 776.805603027344,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2420,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 732.222290039062,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2430,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 693.75,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2440,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 690.25,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2450,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 690.25,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 2460,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 6756.0,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 2470,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 6745.21630859375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 2480,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 6720.46533203125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 2490,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 6695.71435546875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 2500,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 6670.96337890625,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 2510,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 6646.21240234375,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 2520,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 6623.419921875,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 2530,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 2540,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 2550,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 2560,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 2570,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 2580,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 2590,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    },
+    {
+      "frame": 2600,
+      "inside": true,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться через правую дверь и изучить второй эскиз",
+      "x": 6621.35595703125,
+      "y": 189.600006103516
+    }
+  ]
+}

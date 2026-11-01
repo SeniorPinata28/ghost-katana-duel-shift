@@ -1,0 +1,22 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Right wall actual horizontal normal and same-body top grab
+PASS Right wall uses source gripping-hand side rather than nose direction
+PASS Right gripping hand is on exact wall corner
+PASS Away input cannot rotate right hang
+PASS Hang holds real grip frame; release poses do not loop
+PASS Hand stays anchored during away input
+PASS Down releases ledge immediately
+PASS Drop does not immediately regrab
+PASS Left wall actual horizontal normal and same-body top grab
+PASS Left wall keeps original left gripping hand
+PASS Left gripping hand is on exact wall corner
+PASS Away input cannot rotate left hang
+PASS Jump climbs above left ledge without body penetrating wall
+PASS Fixture obtains real right wall normal
+PASS Wall slide follows actual right contact despite away facing
+PASS Fixture obtains real left wall normal
+PASS Wall slide follows actual left contact despite away facing
+PASS Separate cap/wall colliders are not accepted as one ledge
+PASS Top/floor contact is not accepted as horizontal wall
+GRIP RESULTS 19/19

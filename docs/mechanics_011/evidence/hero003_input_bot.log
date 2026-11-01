@@ -1,0 +1,20 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Touch entry enables isolated developer test
+PASS One original Player
+PASS Up replaces separate jump touch action
+PASS Down crouches before choosing any tattoo
+PASS Releasing down restores standing
+PASS Up touch performs ordinary jump
+PASS Ordinary jump lands without relocation
+PASS Fist touch creates actual energy projectile
+PASS Energy attack needs neither ammunition nor reload
+PASS Neon touch enters flight
+PASS Up touch steers flight upward
+PASS Mobile stick accelerates horizontal flight
+PASS Released controls brake flight to hover
+PASS Neon fist has stronger damage and wider explosive area
+PASS Second Neon touch exits flight
+PASS Return removes test session barrier
+PASS Return keeps one Player
+PASS Story disk unchanged after hero mechanics test

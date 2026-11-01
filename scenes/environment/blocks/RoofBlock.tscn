@@ -1,0 +1,31 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/modular_environment_object.gd" id="1_block"]
+[ext_resource type="Texture2D" path="res://assets/environment/tile_blocks/roof_block.png" id="2_texture"]
+
+[sub_resource type="RectangleShape2D" id="BlockShape"]
+size = Vector2(94, 34)
+
+[node name="RoofBlock" type="StaticBody2D"]
+z_index = 2
+script = ExtResource("1_block")
+object_id = "roof_block"
+destructible = false
+max_health = 99
+source_texture = ExtResource("2_texture")
+source_region = Rect2(108, 175, 1956, 385)
+visual_size = Vector2(96, 40)
+collision_size = Vector2(94, 34)
+remove_generated_background = false
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(0, 20)
+scale = Vector2(0.049079754601226995, 0.1038961038961039)
+texture = ExtResource("2_texture")
+region_enabled = true
+region_rect = Rect2(108, 175, 1956, 385)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 17)
+shape = SubResource("BlockShape")

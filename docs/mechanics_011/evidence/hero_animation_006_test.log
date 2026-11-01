@@ -1,0 +1,11 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Dedicated crouch folder creates the crouch clip
+PASS Four usable supplied slide frames are used
+PASS Five supplied wall-jump frames are used
+PASS Dedicated hanging clip is available
+PASS Eight supplied fist frames are used
+PASS Down displays crouch rather than slide stop
+PASS Energy fist action displays punch animation
+PASS Animation changes do not duplicate Player
+HERO_ANIMATION_006 RESULT 8/8

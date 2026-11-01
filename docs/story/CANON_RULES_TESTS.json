@@ -1,0 +1,136 @@
+{
+  "checks": [
+    {
+      "check": "Legacy story label migrates",
+      "pass": true
+    },
+    {
+      "check": "Legacy checkpoint, choice and local repair survive",
+      "pass": true
+    },
+    {
+      "check": "Old Lum contact never grants tattoos automatically",
+      "pass": true
+    },
+    {
+      "check": "New process keeps saved salon checkpoint",
+      "pass": true
+    },
+    {
+      "check": "Gameplay begins without animation cheat",
+      "pass": true
+    },
+    {
+      "check": "E opens salon workbench at shop",
+      "pass": true
+    },
+    {
+      "check": "Workbench cannot apply supernatural tattoo before contact",
+      "pass": true
+    },
+    {
+      "check": "Closing workbench restores gameplay",
+      "pass": true
+    },
+    {
+      "check": "Awakening alone does not unlock effects",
+      "pass": true
+    },
+    {
+      "check": "Tattoo cannot be granted away from open workbench",
+      "pass": true
+    },
+    {
+      "check": "Contact plus salon drawing enables spatial cut",
+      "pass": true
+    },
+    {
+      "check": "Applying same tattoo twice is idempotent",
+      "pass": true
+    },
+    {
+      "check": "Future classes are visible intentions, not usable powers",
+      "pass": true
+    },
+    {
+      "check": "Touch stabilizes ink using one finite sample",
+      "pass": true
+    },
+    {
+      "check": "Second sample is consumed",
+      "pass": true
+    },
+    {
+      "check": "Empty ink stock cannot create unlimited charge",
+      "pass": true
+    },
+    {
+      "check": "Spatial tattoo does not grant flight",
+      "pass": true
+    },
+    {
+      "check": "Electrical power never passively charges Lum ink",
+      "pass": true
+    },
+    {
+      "check": "Spatial cut consumes declared 20 charge",
+      "pass": true
+    },
+    {
+      "check": "Real persistent cut confirms practice target",
+      "pass": true
+    },
+    {
+      "check": "Cut remains after swing finishes",
+      "pass": true
+    },
+    {
+      "check": "Cut records a single world-space contact",
+      "pass": true
+    },
+    {
+      "check": "Cut expires after finite lifetime",
+      "pass": true
+    },
+    {
+      "check": "Empty ink falls back to ordinary katana attack",
+      "pass": true
+    },
+    {
+      "check": "Direct effect creation also requires ink charge",
+      "pass": true
+    },
+    {
+      "check": "Spatial cut stops at solid world wall",
+      "pass": true
+    },
+    {
+      "check": "Tattoo, trial and ink stock survive disk round-trip",
+      "pass": true
+    },
+    {
+      "check": "Interior keeps one Player and cancels queued cut",
+      "pass": true
+    },
+    {
+      "check": "Street camera and gameplay return after interior",
+      "pass": true
+    },
+    {
+      "check": "Electrical terminal toggles do not farm ink charge",
+      "pass": true
+    }
+  ],
+  "engine": {
+    "build": "official",
+    "hash": "7d41c59c457bd5a245092b4e7eb2d833e3b3f8c3",
+    "hex": 263683,
+    "major": 4,
+    "minor": 6,
+    "patch": 3,
+    "status": "stable",
+    "string": "4.6.3-stable (official)",
+    "timestamp": 0
+  },
+  "failed": 0
+}

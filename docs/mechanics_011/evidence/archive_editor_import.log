@@ -1,0 +1,748 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Project initialization (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Scanning file structure...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Loading global class names...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verifying GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creating autoload scripts...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Initializing plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Starting file scan...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | Started Registering global classes... (132 steps)[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   1% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   2% ] [90m[1mupdate_scripts_classes[22m | LumAbilityArena[39m[0m
+[   3% ] [90m[1mupdate_scripts_classes[22m | LumAbilityEffect[39m[0m
+[   3% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   4% ] [90m[1mupdate_scripts_classes[22m | LumAbilityRules[39m[0m
+[   5% ] [90m[1mupdate_scripts_classes[22m | LumAbilityRuntime[39m[0m
+[   6% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   6% ] [90m[1mupdate_scripts_classes[22m | LumInteractiveObject[39m[0m
+[   7% ] [90m[1mupdate_scripts_classes[22m | TattooAbilityController[39m[0m
+[   8% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   9% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   9% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  10% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  11% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  12% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  12% ] [90m[1mupdate_scripts_classes[22m | ThunderKatana[39m[0m
+[  13% ] [90m[1mupdate_scripts_classes[22m | LumWorldInteraction[39m[0m
+[  14% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  15% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  15% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  16% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  17% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  18% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  18% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  19% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  20% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  21% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  21% ] [90m[1mupdate_scripts_classes[22m | CombatBalance[39m[0m
+[  22% ] [90m[1mupdate_scripts_classes[22m | PlayerBalance[39m[0m
+[  23% ] [90m[1mupdate_scripts_classes[22m | SpatialCutConfig[39m[0m
+[  24% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  24% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  25% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  26% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  27% ] [90m[1mupdate_scripts_classes[22m | AuroraDrone[39m[0m
+[  27% ] [90m[1mupdate_scripts_classes[22m | AuroraShooter[39m[0m
+[  28% ] [90m[1mupdate_scripts_classes[22m | IsolationOverseer[39m[0m
+[  29% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  30% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  30% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  31% ] [90m[1mupdate_scripts_classes[22m | RoomManager[39m[0m
+[  32% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  33% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  33% ] [90m[1mupdate_scripts_classes[22m | CombatImpactVFX[39m[0m
+[  34% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  35% ] [90m[1mupdate_scripts_classes[22m | Player2D[39m[0m
+[  36% ] [90m[1mupdate_scripts_classes[22m | PlayerAcrobatics[39m[0m
+[  36% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  37% ] [90m[1mupdate_scripts_classes[22m | PlayerCamera[39m[0m
+[  38% ] [90m[1mupdate_scripts_classes[22m | PlayerCombat2D[39m[0m
+[  39% ] [90m[1mupdate_scripts_classes[22m | PlayerCrouch[39m[0m
+[  39% ] [90m[1mupdate_scripts_classes[22m | PlayerFocusController[39m[0m
+[  40% ] [90m[1mupdate_scripts_classes[22m | PlayerMovement2D[39m[0m
+[  41% ] [90m[1mupdate_scripts_classes[22m | PlayerNeonAbilities[39m[0m
+[  42% ] [90m[1mupdate_scripts_classes[22m | PlayerVFXController[39m[0m
+[  42% ] [90m[1mupdate_scripts_classes[22m | PlayerWeaponController[39m[0m
+[  43% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  44% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  45% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  45% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  46% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  47% ] [90m[1mupdate_scripts_classes[22m | SandboxModularBuilding[39m[0m
+[  48% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  48% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  49% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  50% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  51% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  51% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  52% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  53% ] [90m[1mupdate_scripts_classes[22m | AnimationLabUI[39m[0m
+[  54% ] [90m[1mupdate_scripts_classes[22m | MobileControls[39m[0m
+[  54% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  55% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  56% ] [90m[1mupdate_scripts_classes[22m | RaceVehicle[39m[0m
+[  57% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  57% ] [90m[1mupdate_scripts_classes[22m | AccidentSequence[39m[0m
+[  58% ] [90m[1mupdate_scripts_classes[22m | AuroraCamera[39m[0m
+[  59% ] [90m[1mupdate_scripts_classes[22m | AuroraProjectile[39m[0m
+[  60% ] [90m[1mupdate_scripts_classes[22m | Bullet2D[39m[0m
+[  60% ] [90m[1mupdate_scripts_classes[22m | CheckpointArea[39m[0m
+[  61% ] [90m[1mupdate_scripts_classes[22m | DistributionChoiceConsole[39m[0m
+[  62% ] [90m[1mupdate_scripts_classes[22m | DistributionNode[39m[0m
+[  63% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  63% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  64% ] [90m[1mupdate_scripts_classes[22m | LightNetworkObject[39m[0m
+[  65% ] [90m[1mupdate_scripts_classes[22m | ModularEnvironmentObject[39m[0m
+[  66% ] [90m[1mupdate_scripts_classes[22m | NeonBlastVFX[39m[0m
+[  66% ] [90m[1mupdate_scripts_classes[22m | NeonLine2D[39m[0m
+[  67% ] [90m[1mupdate_scripts_classes[22m | NetworkDoor[39m[0m
+[  68% ] [90m[1mupdate_scripts_classes[22m | RooftopTerminal[39m[0m
+[  69% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  69% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  70% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  71% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  72% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  72% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  73% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  74% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  75% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  75% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  76% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  77% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  78% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  78% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  79% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  80% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  81% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  81% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  82% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  83% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  84% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  84% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  85% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  86% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  87% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  87% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  88% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  89% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  90% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  90% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  91% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  92% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  93% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  93% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  94% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  95% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  96% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  96% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  97% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  98% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[92m[ DONE ][39m [1mupdate_scripts_classes[22m
+[0m
+[   0% ] [90m[1m_update_scan_actions[22m | Started Scanning actions... (191 steps)[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | background_far_neon_city.png[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | background_far_night_city_skyline.png[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | background_foreground_neon_props_rgb.png[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | background_foreground_urban_props_layer.png[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | background_foreground_urban_props_layer_transparent.png[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | background_midground_old_rooftops_shrine.png[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | background_midground_old_rooftops_shrine_transparent.png[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | background_mid_neon_shrine_district.png[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | metro_platform.png[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | neon_transport_background.png[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | rail_background.png[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | rail_foreground.png[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | lane_01.png[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | lane_02.png[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | lane_03.png[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | lane_04.png[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | lane_05.png[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | lane_06.png[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | lane_07.png[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | lane_08.png[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | lane_09.png[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | lane_10.png[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | lane_11.png[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | lane_12.png[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | lane_13.png[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | lane_14.png[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | lane_15.png[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | lane_16.png[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | lane_contact_sheet.png[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | road_16_lanes_30deg.png[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | bike_lane_lower.png[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | bike_lane_upper.png[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | car_road_lower_2lane.png[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | car_road_upper_2lane.png[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | road_edge_neon_cyan.png[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | road_edge_neon_pink.png[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | road_16_lanes_30deg.png[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | drone_idle.png[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | shooter_aim.png[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | shooter_attack.png[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | shooter_back.png[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | shooter_front.png[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | shooter_idle.png[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | shooter_left.png[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | shooter_right.png[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m |  BathroomRoom.PNG[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | BedroomRoom.PNG[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | NoodleRoom.PNG[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | TattooRoom.PNG[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | ledge_short.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | platform_terminal.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | roof_edge_left.png[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | roof_edge_right.png[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | roof_straight.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | wall_tall.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | noodle_owner.png[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | roof_power_panel.png[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | aurora_control_modules.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | emergency_ruins_modules.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | neon_shrine_modules.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | breakable_block.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | corner_left.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | corner_right.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | ledge_block_rgb.png[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | roof_block.png[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | wall_block_rgb.png[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | Иллюстрация_без_названия.png[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | attack_katana_01.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | attack_katana_02.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | attack_katana_03.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | attack_katana_04.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | attack_katana_05.png[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | attack_katana_06.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | crouch_01.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | dash_01.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | dash_02.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | dash_03.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | dash_04.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | dash_05.png[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | dash_06.png[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | fall_01.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | fall_02.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | fall_03.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | fall_04.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | flip_01.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | flip_02.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | flip_03.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | flip_04.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | flip_05.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | flip_06.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | flip_07.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | flip_08.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | hang_01.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | hang_02.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | hang_03.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | hang_04.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | hurt_01.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | hurt_02.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | hurt_03.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | hurt_04.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | idle_01.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | idle_02.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | idle_03.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | idle_04.png[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | idle_05.png[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | idle_06.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | idle_07.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | idle_08.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | injured_01.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | injured_02.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | injured_03.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | injured_04.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | jump_01.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | jump_02.png[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | jump_03.png[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | jump_04.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | jump_05.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | jump_06.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | jump_07.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | neon_01.png[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | neon_02.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | neon_03.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | neon_04.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | neon_05.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | neon_06.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | neon_07.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | neon_08.png[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | punch_01.png[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | punch_02.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | punch_03.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | punch_04.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | punch_05.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | punch_06.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | punch_07.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | punch_08.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | run_01.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | run_02.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | run_03.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | run_04.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | run_05.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | run_06.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | run_07.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | run_08.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | shoot_01.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | shoot_02.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | shoot_03.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | shoot_04.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | shoot_05.png[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | shoot_06.png[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | slide_stop_01.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | slide_stop_02.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | slide_stop_03.png[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | slide_stop_04.png[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | slide_stop_04_large_canvas.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | sit_on_chair.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | wall_jump_01.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | wall_jump_02.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | wall_jump_03.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | wall_jump_04.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | wall_jump_05.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | wall_slide_01.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | wall_slide_02.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | wall_slide_03.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | wall_slide_04.png[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m |     platform_clean_future_cyan.png.PNG[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m |     platform_corrupted_purple.png.PNG[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m |     platform_industrial_hazard.png.PNG[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m |     platform_neon_cyan.png.PNG[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m |     platform_neon_magenta.png.PNG[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m |     platform_neon_magenta_long.png.PNG[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | 1-Фото-1.jpg[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | 2-Фото-2.jpg[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | 3-Фото-3.jpg[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | 4-Фото-4.jpg[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | bike_player.png[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | RaceSector02_ASSET_BASE_v0_preview.jpg[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | road_16_lanes_30deg_redrawn.png[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | home.png.png[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | aurora.png[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | bathroom.png[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | bedroom.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | mirror.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | ramen.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | tattoo.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | workbench.png[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | route168-arm.png[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | route168-salon.png[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | service-yard.png[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | tattoo-lab-editor.png[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | training.png[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | icon.svg[39m[0m
+[92m[ DONE ][39m [1m_update_scan_actions[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (190 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   1% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   1% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   2% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   2% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   3% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   3% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   4% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   4% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   5% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   5% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   6% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   6% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   7% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   7% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   8% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   8% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   9% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   9% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  10% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  10% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  11% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  12% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  12% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  13% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  13% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  14% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  14% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  15% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  15% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  16% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  16% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  17% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  17% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  18% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  18% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  19% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  19% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  20% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  20% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  21% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  21% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  22% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  23% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  23% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  24% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  24% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  25% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  25% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  26% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  26% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  27% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  27% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  28% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  28% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  29% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  29% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  30% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  30% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  31% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  31% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  32% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  32% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  33% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  34% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  34% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  35% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  35% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  36% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  36% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  37% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  37% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  38% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  38% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  39% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  39% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  40% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  40% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  41% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  41% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  42% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  42% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  43% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  43% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  44% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  45% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  45% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  46% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  46% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  47% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  47% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  48% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  48% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  49% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  49% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  50% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  50% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  51% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  51% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  52% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  52% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  53% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  53% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  54% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  54% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  55% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  56% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  56% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  57% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  57% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  58% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  58% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  59% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  59% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  60% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  60% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  61% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  61% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  62% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  62% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  63% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  63% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  64% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  64% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  65% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  65% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  66% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  67% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  67% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  68% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  68% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  69% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  69% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  70% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  70% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  71% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  71% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  72% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  72% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  73% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  73% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  74% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  74% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  75% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  75% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  76% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  76% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  77% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  78% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  78% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  79% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  79% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  80% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  80% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  81% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  81% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  82% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  82% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  83% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  83% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  84% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  84% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  85% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  85% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  86% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  86% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  87% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  87% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  88% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  89% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  89% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  90% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  90% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  91% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  91% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  92% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  92% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  93% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  93% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  94% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  94% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  95% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  95% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  96% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  96% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  97% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  97% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  98% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  98% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing pre-reimport operations...[39m[0m
+[   0% ] [90m[1mreimport[22m | neon_02.png[39m[0m
+[   0% ] [90m[1mreimport[22m | neon_03.png[39m[0m
+[   1% ] [90m[1mreimport[22m | neon_04.png[39m[0m
+[   1% ] [90m[1mreimport[22m | neon_05.png[39m[0m
+[   2% ] [90m[1mreimport[22m | neon_06.png[39m[0m
+[   2% ] [90m[1mreimport[22m | neon_07.png[39m[0m
+[   3% ] [90m[1mreimport[22m | neon_08.png[39m[0m
+[   3% ] [90m[1mreimport[22m | punch_01.png[39m[0m
+[   4% ] [90m[1mreimport[22m | punch_02.png[39m[0m
+[   4% ] [90m[1mreimport[22m | punch_03.png[39m[0m
+[   5% ] [90m[1mreimport[22m | punch_04.png[39m[0m
+[   5% ] [90m[1mreimport[22m | punch_05.png[39m[0m
+[   6% ] [90m[1mreimport[22m | punch_06.png[39m[0m
+[   6% ] [90m[1mreimport[22m | punch_07.png[39m[0m
+[   7% ] [90m[1mreimport[22m | punch_08.png[39m[0m
+[   7% ] [90m[1mreimport[22m | run_01.png[39m[0m
+[   8% ] [90m[1mreimport[22m | run_02.png[39m[0m
+[   8% ] [90m[1mreimport[22m | run_03.png[39m[0m
+[   9% ] [90m[1mreimport[22m | run_04.png[39m[0m
+[   9% ] [90m[1mreimport[22m | run_05.png[39m[0m
+[  10% ] [90m[1mreimport[22m | run_06.png[39m[0m
+[  10% ] [90m[1mreimport[22m | run_07.png[39m[0m
+[  11% ] [90m[1mreimport[22m | run_08.png[39m[0m
+[  12% ] [90m[1mreimport[22m | hurt_01.png[39m[0m
+[  12% ] [90m[1mreimport[22m | hurt_02.png[39m[0m
+[  13% ] [90m[1mreimport[22m | hurt_03.png[39m[0m
+[  13% ] [90m[1mreimport[22m | hurt_04.png[39m[0m
+[  14% ] [90m[1mreimport[22m | idle_01.png[39m[0m
+[  14% ] [90m[1mreimport[22m | idle_02.png[39m[0m
+[  15% ] [90m[1mreimport[22m | idle_03.png[39m[0m
+[  15% ] [90m[1mreimport[22m | idle_04.png[39m[0m
+[  16% ] [90m[1mreimport[22m | idle_05.png[39m[0m
+[  16% ] [90m[1mreimport[22m | idle_06.png[39m[0m
+[  17% ] [90m[1mreimport[22m | idle_07.png[39m[0m
+[  17% ] [90m[1mreimport[22m | idle_08.png[39m[0m
+[  18% ] [90m[1mreimport[22m | injured_01.png[39m[0m
+[  18% ] [90m[1mreimport[22m | injured_02.png[39m[0m
+[  19% ] [90m[1mreimport[22m | injured_03.png[39m[0m
+[  19% ] [90m[1mreimport[22m | injured_04.png[39m[0m
+[  20% ] [90m[1mreimport[22m | jump_01.png[39m[0m
+[  20% ] [90m[1mreimport[22m | jump_02.png[39m[0m
+[  21% ] [90m[1mreimport[22m | jump_03.png[39m[0m
+[  21% ] [90m[1mreimport[22m | jump_04.png[39m[0m
+[  22% ] [90m[1mreimport[22m | jump_05.png[39m[0m
+[  23% ] [90m[1mreimport[22m | jump_06.png[39m[0m
+[  23% ] [90m[1mreimport[22m | jump_07.png[39m[0m
+[  24% ] [90m[1mreimport[22m | neon_01.png[39m[0m
+[  24% ] [90m[1mreimport[22m |     platform_neon_cyan.png.PNG[39m[0m
+[  25% ] [90m[1mreimport[22m |     platform_neon_magenta.png.PNG[39m[0m
+[  25% ] [90m[1mreimport[22m |     platform_neon_magenta_long.png.PNG[39m[0m
+[  26% ] [90m[1mreimport[22m | 1-Фото-1.jpg[39m[0m
+[  26% ] [90m[1mreimport[22m | 2-Фото-2.jpg[39m[0m
+[  27% ] [90m[1mreimport[22m | 3-Фото-3.jpg[39m[0m
+[  27% ] [90m[1mreimport[22m | 4-Фото-4.jpg[39m[0m
+[  28% ] [90m[1mreimport[22m | bike_player.png[39m[0m
+[  28% ] [90m[1mreimport[22m | RaceSector02_ASSET_BASE_v0_preview.jpg[39m[0m
+[  29% ] [90m[1mreimport[22m | road_16_lanes_30deg_redrawn.png[39m[0m
+[  29% ] [90m[1mreimport[22m | home.png.png[39m[0m
+[  30% ] [90m[1mreimport[22m | aurora.png[39m[0m
+[  30% ] [90m[1mreimport[22m | bathroom.png[39m[0m
+[  31% ] [90m[1mreimport[22m | bedroom.png[39m[0m
+[  31% ] [90m[1mreimport[22m | mirror.png[39m[0m
+[  32% ] [90m[1mreimport[22m | ramen.png[39m[0m
+[  32% ] [90m[1mreimport[22m | tattoo.png[39m[0m
+[  33% ] [90m[1mreimport[22m | workbench.png[39m[0m
+[  34% ] [90m[1mreimport[22m | route168-arm.png[39m[0m
+[  34% ] [90m[1mreimport[22m | route168-salon.png[39m[0m
+[  35% ] [90m[1mreimport[22m | service-yard.png[39m[0m
+[  35% ] [90m[1mreimport[22m | tattoo-lab-editor.png[39m[0m
+[  36% ] [90m[1mreimport[22m | training.png[39m[0m
+[  36% ] [90m[1mreimport[22m | icon.svg[39m[0m
+[  37% ] [90m[1mreimport[22m | shoot_01.png[39m[0m
+[  37% ] [90m[1mreimport[22m | shoot_02.png[39m[0m
+[  38% ] [90m[1mreimport[22m | shoot_03.png[39m[0m
+[  38% ] [90m[1mreimport[22m | shoot_04.png[39m[0m
+[  39% ] [90m[1mreimport[22m | shoot_05.png[39m[0m
+[  39% ] [90m[1mreimport[22m | shoot_06.png[39m[0m
+[  40% ] [90m[1mreimport[22m | slide_stop_01.png[39m[0m
+[  40% ] [90m[1mreimport[22m | slide_stop_02.png[39m[0m
+[  41% ] [90m[1mreimport[22m | slide_stop_03.png[39m[0m
+[  41% ] [90m[1mreimport[22m | slide_stop_04.png[39m[0m
+[  42% ] [90m[1mreimport[22m | slide_stop_04_large_canvas.png[39m[0m
+[  42% ] [90m[1mreimport[22m | sit_on_chair.png[39m[0m
+[  43% ] [90m[1mreimport[22m | wall_jump_01.png[39m[0m
+[  43% ] [90m[1mreimport[22m | wall_jump_02.png[39m[0m
+[  44% ] [90m[1mreimport[22m | wall_jump_03.png[39m[0m
+[  45% ] [90m[1mreimport[22m | wall_jump_04.png[39m[0m
+[  45% ] [90m[1mreimport[22m | wall_jump_05.png[39m[0m
+[  46% ] [90m[1mreimport[22m | wall_slide_01.png[39m[0m
+[  46% ] [90m[1mreimport[22m | wall_slide_02.png[39m[0m
+[  47% ] [90m[1mreimport[22m | wall_slide_03.png[39m[0m
+[  47% ] [90m[1mreimport[22m | wall_slide_04.png[39m[0m
+[  48% ] [90m[1mreimport[22m |     platform_clean_future_cyan.png.PNG[39m[0m
+[  48% ] [90m[1mreimport[22m |     platform_corrupted_purple.png.PNG[39m[0m
+[  49% ] [90m[1mreimport[22m |     platform_industrial_hazard.png.PNG[39m[0m
+[  49% ] [90m[1mreimport[22m | lane_13.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lane_14.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lane_15.png[39m[0m
+[  51% ] [90m[1mreimport[22m | lane_16.png[39m[0m
+[  51% ] [90m[1mreimport[22m | lane_contact_sheet.png[39m[0m
+[  52% ] [90m[1mreimport[22m | road_16_lanes_30deg.png[39m[0m
+[  52% ] [90m[1mreimport[22m | bike_lane_lower.png[39m[0m
+[  53% ] [90m[1mreimport[22m | bike_lane_upper.png[39m[0m
+[  53% ] [90m[1mreimport[22m | car_road_lower_2lane.png[39m[0m
+[  54% ] [90m[1mreimport[22m | car_road_upper_2lane.png[39m[0m
+[  54% ] [90m[1mreimport[22m | road_edge_neon_cyan.png[39m[0m
+[  55% ] [90m[1mreimport[22m | road_edge_neon_pink.png[39m[0m
+[  56% ] [90m[1mreimport[22m | road_16_lanes_30deg.png[39m[0m
+[  56% ] [90m[1mreimport[22m | shooter_aim.png[39m[0m
+[  57% ] [90m[1mreimport[22m | shooter_attack.png[39m[0m
+[  57% ] [90m[1mreimport[22m | shooter_back.png[39m[0m
+[  58% ] [90m[1mreimport[22m | shooter_front.png[39m[0m
+[  58% ] [90m[1mreimport[22m | shooter_idle.png[39m[0m
+[  59% ] [90m[1mreimport[22m | shooter_left.png[39m[0m
+[  59% ] [90m[1mreimport[22m | shooter_right.png[39m[0m
+[  60% ] [90m[1mreimport[22m |  BathroomRoom.PNG[39m[0m
+[  60% ] [90m[1mreimport[22m | BedroomRoom.PNG[39m[0m
+[  61% ] [90m[1mreimport[22m | NoodleRoom.PNG[39m[0m
+[  61% ] [90m[1mreimport[22m | background_far_neon_city.png[39m[0m
+[  62% ] [90m[1mreimport[22m | background_far_night_city_skyline.png[39m[0m
+[  62% ] [90m[1mreimport[22m | background_far_night_city_skyline.png[39m[0m
+[  62% ] [90m[1mreimport[22m | background_foreground_neon_props_rgb.png[39m[0m
+[  63% ] [90m[1mreimport[22m | background_foreground_urban_props_layer.png[39m[0m
+[  63% ] [90m[1mreimport[22m | background_foreground_urban_props_layer.png[39m[0m
+[  63% ] [90m[1mreimport[22m | background_foreground_urban_props_layer.png[39m[0m
+[  63% ] [90m[1mreimport[22m | background_foreground_urban_props_layer_transparent.png[39m[0m
+[  64% ] [90m[1mreimport[22m | background_midground_old_rooftops_shrine.png[39m[0m
+[  64% ] [90m[1mreimport[22m | background_midground_old_rooftops_shrine.png[39m[0m
+[  64% ] [90m[1mreimport[22m | background_midground_old_rooftops_shrine_transparent.png[39m[0m
+[  64% ] [90m[1mreimport[22m | background_midground_old_rooftops_shrine_transparent.png[39m[0m
+[  65% ] [90m[1mreimport[22m | background_mid_neon_shrine_district.png[39m[0m
+[  65% ] [90m[1mreimport[22m | metro_platform.png[39m[0m
+[  66% ] [90m[1mreimport[22m | neon_transport_background.png[39m[0m
+[  67% ] [90m[1mreimport[22m | rail_background.png[39m[0m
+[  67% ] [90m[1mreimport[22m | rail_foreground.png[39m[0m
+[  68% ] [90m[1mreimport[22m | lane_01.png[39m[0m
+[  68% ] [90m[1mreimport[22m | lane_02.png[39m[0m
+[  69% ] [90m[1mreimport[22m | lane_03.png[39m[0m
+[  69% ] [90m[1mreimport[22m | lane_04.png[39m[0m
+[  70% ] [90m[1mreimport[22m | lane_05.png[39m[0m
+[  70% ] [90m[1mreimport[22m | lane_06.png[39m[0m
+[  71% ] [90m[1mreimport[22m | lane_07.png[39m[0m
+[  71% ] [90m[1mreimport[22m | lane_08.png[39m[0m
+[  72% ] [90m[1mreimport[22m | lane_09.png[39m[0m
+[  72% ] [90m[1mreimport[22m | lane_10.png[39m[0m
+[  73% ] [90m[1mreimport[22m | lane_11.png[39m[0m
+[  73% ] [90m[1mreimport[22m | lane_12.png[39m[0m
+[  74% ] [90m[1mreimport[22m | attack_katana_06.png[39m[0m
+[  74% ] [90m[1mreimport[22m | crouch_01.png[39m[0m
+[  75% ] [90m[1mreimport[22m | dash_01.png[39m[0m
+[  75% ] [90m[1mreimport[22m | dash_02.png[39m[0m
+[  76% ] [90m[1mreimport[22m | dash_03.png[39m[0m
+[  76% ] [90m[1mreimport[22m | dash_04.png[39m[0m
+[  77% ] [90m[1mreimport[22m | dash_05.png[39m[0m
+[  78% ] [90m[1mreimport[22m | dash_06.png[39m[0m
+[  78% ] [90m[1mreimport[22m | fall_01.png[39m[0m
+[  79% ] [90m[1mreimport[22m | fall_02.png[39m[0m
+[  79% ] [90m[1mreimport[22m | fall_03.png[39m[0m
+[  80% ] [90m[1mreimport[22m | fall_04.png[39m[0m
+[  80% ] [90m[1mreimport[22m | flip_01.png[39m[0m
+[  81% ] [90m[1mreimport[22m | flip_02.png[39m[0m
+[  81% ] [90m[1mreimport[22m | flip_03.png[39m[0m
+[  82% ] [90m[1mreimport[22m | flip_04.png[39m[0m
+[  82% ] [90m[1mreimport[22m | flip_05.png[39m[0m
+[  83% ] [90m[1mreimport[22m | flip_06.png[39m[0m
+[  83% ] [90m[1mreimport[22m | flip_07.png[39m[0m
+[  84% ] [90m[1mreimport[22m | flip_08.png[39m[0m
+[  84% ] [90m[1mreimport[22m | hang_01.png[39m[0m
+[  85% ] [90m[1mreimport[22m | hang_02.png[39m[0m
+[  85% ] [90m[1mreimport[22m | hang_03.png[39m[0m
+[  86% ] [90m[1mreimport[22m | hang_04.png[39m[0m
+[  86% ] [90m[1mreimport[22m | TattooRoom.PNG[39m[0m
+[  87% ] [90m[1mreimport[22m | ledge_short.png[39m[0m
+[  87% ] [90m[1mreimport[22m | ledge_short.png[39m[0m
+[  87% ] [90m[1mreimport[22m | platform_terminal.png[39m[0m
+[  88% ] [90m[1mreimport[22m | roof_edge_left.png[39m[0m
+[  88% ] [90m[1mreimport[22m | roof_edge_left.png[39m[0m
+[  89% ] [90m[1mreimport[22m | roof_edge_right.png[39m[0m
+[  89% ] [90m[1mreimport[22m | roof_edge_right.png[39m[0m
+[  89% ] [90m[1mreimport[22m | roof_straight.png[39m[0m
+[  90% ] [90m[1mreimport[22m | wall_tall.png[39m[0m
+[  90% ] [90m[1mreimport[22m | wall_tall.png[39m[0m
+[  90% ] [90m[1mreimport[22m | wall_tall.png[39m[0m
+[  90% ] [90m[1mreimport[22m | noodle_owner.png[39m[0m
+[  91% ] [90m[1mreimport[22m | roof_power_panel.png[39m[0m
+[  91% ] [90m[1mreimport[22m | roof_power_panel.png[39m[0m
+[  91% ] [90m[1mreimport[22m | roof_power_panel.png[39m[0m
+[  91% ] [90m[1mreimport[22m | aurora_control_modules.png[39m[0m
+[  92% ] [90m[1mreimport[22m | emergency_ruins_modules.png[39m[0m
+[  92% ] [90m[1mreimport[22m | neon_shrine_modules.png[39m[0m
+[  92% ] [90m[1mreimport[22m | neon_shrine_modules.png[39m[0m
+[  93% ] [90m[1mreimport[22m | breakable_block.png[39m[0m
+[  93% ] [90m[1mreimport[22m | corner_left.png[39m[0m
+[  94% ] [90m[1mreimport[22m | corner_right.png[39m[0m
+[  94% ] [90m[1mreimport[22m | corner_right.png[39m[0m
+[  94% ] [90m[1mreimport[22m | ledge_block_rgb.png[39m[0m
+[  95% ] [90m[1mreimport[22m | roof_block.png[39m[0m
+[  95% ] [90m[1mreimport[22m | wall_block_rgb.png[39m[0m
+[  96% ] [90m[1mreimport[22m | Иллюстрация_без_названия.png[39m[0m
+[  96% ] [90m[1mreimport[22m | attack_katana_01.png[39m[0m
+[  97% ] [90m[1mreimport[22m | attack_katana_02.png[39m[0m
+[  97% ] [90m[1mreimport[22m | attack_katana_03.png[39m[0m
+[  98% ] [90m[1mreimport[22m | attack_katana_04.png[39m[0m
+[  98% ] [90m[1mreimport[22m | attack_katana_05.png[39m[0m
+[  99% ] [90m[1mreimport[22m | Finalizing Asset Import...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (190 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing post-reimport operations...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Loading editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Loading editor layout...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Loading docks...[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m

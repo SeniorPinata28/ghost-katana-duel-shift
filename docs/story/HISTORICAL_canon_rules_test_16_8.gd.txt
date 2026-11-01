@@ -1,0 +1,208 @@
+extends Node
+
+const CITY := preload("res://scenes/levels/CitySector01.tscn")
+var checks: Array[Dictionary] = []
+var city: Node2D
+var hero: Player2D
+var output_dir := "user://canon_tests"
+
+func check(ok: bool, name: String) -> void:
+    checks.append({"pass": ok, "check": name})
+    print(("PASS " if ok else "FAIL ") + name)
+
+func frames(count: int) -> void:
+    for i in count:
+        await get_tree().physics_frame
+        await get_tree().process_frame
+
+func tap(action: String) -> void:
+    Input.action_press(action)
+    await frames(2)
+    Input.action_release(action)
+    await frames(12)
+
+func _ready() -> void:
+    for arg in OS.get_cmdline_user_args():
+        if arg.begins_with("--test-output="):
+            output_dir = arg.trim_prefix("--test-output=")
+    DirAccess.make_dir_recursive_absolute(output_dir)
+    # A pre-canon save retains its choices, checkpoint and charge, but grants no tattoo.
+    SaveManager.state = {"checkpoint_x":455,"checkpoint_y":617,"story_beat":"work_shift","lum_state":2,"lum_charge":50,"node_decision":"shutdown","noodle_power_restored":true}
+    SaveManager.save_game()
+    SaveManager.load_game()
+    check(SaveManager.get_value("story_beat") == "tattoo_artist_day", "Legacy story label migrates")
+    check(SaveManager.get_checkpoint() == Vector2(455,617) and SaveManager.get_value("node_decision") == "shutdown" and SaveManager.get_value("noodle_power_restored"), "Legacy checkpoint, choice and local repair survive")
+    check(TattooManager.owned_tattoos().is_empty() and not TattooManager.can_use("spatial_cut"), "Old Lum contact never grants tattoos automatically")
+    SaveManager.state = SaveManager.DEFAULT_STATE.duplicate(true)
+    SaveManager.set_checkpoint(Vector2(455,617))
+    SaveManager.save_game()
+    LumManager.state = LumManager.LumState.DORMANT
+    LumManager.set_charge(0)
+    InputContextManager.set_context(InputContextManager.Context.GAMEPLAY)
+    city = CITY.instantiate()
+    add_child(city)
+    hero = city.player
+    await frames(12)
+    check(hero.global_position.distance_to(Vector2(455,617)) < 1, "New process keeps saved salon checkpoint")
+    check(not hero.animation_test_unlock, "Gameplay begins without animation cheat")
+    await tap("interact")
+    check(city.studio_station.menu_open, "E opens salon workbench at shop")
+    await tap("ui_accept")
+    check(TattooManager.owned_tattoos().is_empty(), "Workbench cannot apply supernatural tattoo before contact")
+    await tap("ui_cancel")
+    check(InputContextManager.gameplay_enabled(), "Closing workbench restores gameplay")
+    check(not hero.sprite.get_node("TattooArmMark").visible, "No arm tattoo before drawing is applied")
+    var route := city.get_node("StoryRoute168")
+    hero.global_position = Vector2(680,617)
+    route.open_archive()
+    check(not route.menu_open and not SaveManager.get_value("object_animation_sketch_found",false), "Archive clue is gated before the anomaly")
+    hero.global_position = Vector2(455,617)
+    LumManager.begin_contact()
+    LumManager.unlock_basic_connection()
+    check(not hero.has_tattoo_ability("movement") and not hero.has_tattoo_ability("spatial_cut"), "Awakening alone does not unlock effects")
+    check(not TattooManager.apply_tattoo("spatial_cut"), "Tattoo cannot be granted away from open workbench")
+    await tap("interact")
+    await tap("ui_accept")
+    check(not TattooManager.has_tattoo("spatial_cut"), "Applying requires an explicit sketch choice")
+    check(TattooManager.select_sketch("spatial_cut", city.studio_station), "Select spatial sketch at workbench")
+    await frames(12)
+    await tap("ui_accept")
+    check(TattooManager.has_tattoo("spatial_cut") and hero.has_tattoo_ability("spatial_cut"), "Contact plus salon drawing enables spatial cut")
+    check(not TattooManager.apply_tattoo("spatial_cut", city.studio_station), "Applying same tattoo twice is idempotent")
+    check(not TattooManager.apply_tattoo("portals", city.studio_station) and not TattooManager.can_use("object_animation") and not TattooManager.can_use("reality_distortion"), "Future classes are visible intentions, not usable powers")
+    LumManager.set_charge(0)
+    var touch := InputEventScreenTouch.new()
+    touch.pressed = true
+    touch.position = get_viewport().get_screen_transform() * city.studio_station.ink_button.get_global_rect().get_center()
+    Input.parse_input_event(touch)
+    await frames(12)
+    touch = InputEventScreenTouch.new()
+    touch.pressed = false
+    touch.position = get_viewport().get_screen_transform() * city.studio_station.ink_button.get_global_rect().get_center()
+    Input.parse_input_event(touch)
+    await frames(4)
+    check(LumManager.local_charge == 60 and TattooManager.ink_stock() == 1, "Touch stabilizes ink using one finite sample")
+    LumManager.set_charge(0)
+    check(TattooManager.stabilize_ink(city.studio_station) and TattooManager.ink_stock() == 0, "Second sample is consumed")
+    LumManager.set_charge(0)
+    check(not TattooManager.stabilize_ink(city.studio_station), "Empty ink stock cannot create unlimited charge")
+    await tap("ui_cancel")
+    LumManager.set_charge(60)
+    hero.neon.activate_neon_flight()
+    check(not hero.neon.is_flying() and LumManager.local_charge == 60, "Spatial tattoo does not grant flight")
+    # A real powered network lamp nearby cannot charge the ink.
+    var lamp := preload("res://scripts/world/light_network_object.gd").new()
+    lamp.network_id = "canon_test_lamp"
+    lamp.size = Vector2(1,1)
+    city.add_child(lamp)
+    lamp.global_position = hero.global_position + Vector2(-45,-45)
+    LumManager.set_charge(10)
+    await frames(35)
+    check(LumManager.local_charge == 10, "Electrical power never passively charges Lum ink")
+    lamp.queue_free()
+    # Keyboard katana input produces the real sustained contact-damage cut.
+    hero.global_position = Vector2(315,617)
+    hero.velocity = Vector2.ZERO
+    hero.movement.facing = -1
+    LumManager.set_charge(60)
+    Input.action_press("attack")
+    await frames(35)
+    Input.action_release("attack")
+    await frames(20)
+    check(LumManager.local_charge == 40, "Spatial cut consumes declared 20 charge")
+    check(SaveManager.get_value("first_cut_mastered",false), "Real persistent cut confirms practice target")
+    await frames(25)
+    check(hero.combat.attack_active <= 0 and not NeonLineManager.active_lines.is_empty(), "Cut remains after swing finishes")
+    var target: StaticBody2D = city.studio_station.practice_target
+    if not NeonLineManager.active_lines.is_empty():
+        var line: NeonLine2D = NeonLineManager.active_lines[0]
+        check(line.hit_targets.has(target.get_instance_id()) and line.top_level and line.global_position == Vector2.ZERO, "Cut records a single world-space contact")
+    else:
+        check(false, "Cut records a single world-space contact")
+    check(SaveManager.get_value("aurora_anomaly_detected",false), "Practice sensor notifies Aurora after actual cut")
+    var alert := AuroraDirector.alert_level
+    target.receive_spatial_cut(2,hero)
+    check(AuroraDirector.alert_level == alert, "Repeated trial does not duplicate anomaly alert")
+    check(hero.sprite.get_node("TattooArmMark").visible, "Tattoo overlay appears on owned tattoo")
+    await frames(190)
+    check(NeonLineManager.active_lines.is_empty(), "Cut expires after finite lifetime")
+    LumManager.set_charge(0)
+    hero.combat.attack_cooldown = 0
+    Input.action_press("attack")
+    await frames(35)
+    Input.action_release("attack")
+    await frames(2)
+    check(hero.combat.attack_active > 0 and NeonLineManager.active_lines.is_empty(), "Empty ink falls back to ordinary katana attack")
+    await frames(35)
+    # Ordinary static geometry blocks a spatial line; actors are damage targets.
+    var wall := StaticBody2D.new()
+    var collider := CollisionShape2D.new()
+    var shape := RectangleShape2D.new()
+    shape.size = Vector2(12,80)
+    collider.shape = shape
+    wall.add_child(collider)
+    city.add_child(wall)
+    wall.global_position = Vector2(370,583)
+    await frames(2)
+    check(NeonLineManager.create_spatial_cut(Vector2(340,583),Vector2(560,583),hero) == null, "Direct effect creation also requires ink charge")
+    LumManager.set_charge(40)
+    var clipped := NeonLineManager.create_spatial_cut(Vector2(340,583),Vector2(560,583),hero)
+    check(clipped != null and clipped.points[1].x < 370, "Spatial cut stops at solid world wall")
+    NeonLineManager.clear_lines()
+    wall.queue_free()
+    SaveManager.save_game()
+    SaveManager.load_game()
+    check(TattooManager.has_tattoo("spatial_cut") and SaveManager.get_value("first_cut_mastered",false) and TattooManager.ink_stock() == 0, "Tattoo, trial and ink stock survive disk round-trip")
+    hero.global_position = Vector2(680,617)
+    await frames(14)
+    var clue_touch := InputEventScreenTouch.new()
+    clue_touch.pressed = true
+    clue_touch.position = get_viewport().get_screen_transform() * route.prompt.get_global_rect().get_center()
+    Input.parse_input_event(clue_touch)
+    await frames(14)
+    clue_touch = InputEventScreenTouch.new()
+    clue_touch.position = get_viewport().get_screen_transform() * route.prompt.get_global_rect().get_center()
+    Input.parse_input_event(clue_touch)
+    await frames(4)
+    check(route.menu_open and SaveManager.get_value("object_animation_sketch_found",false), "Touch reads second drawing clue after the trial")
+    await tap("ui_cancel")
+    check(InputContextManager.gameplay_enabled(), "Archive closes to gameplay")
+    SaveManager.save_game()
+    SaveManager.load_game()
+    check(SaveManager.get_value("aurora_anomaly_detected",false) and SaveManager.get_value("object_animation_sketch_found",false), "Anomaly and second drawing clue survive reload")
+    hero.global_position = Vector2(455,617)
+    await frames(14)
+    await tap("interact")
+    check(TattooManager.select_sketch("object_animation",city.studio_station), "Found second sketch can be inspected in salon")
+    await frames(14)
+    await tap("ui_accept")
+    check(not TattooManager.has_tattoo("object_animation") and not TattooManager.can_use("object_animation"), "Incomplete second sketch cannot be applied")
+    await tap("ui_cancel")
+    # Existing interior transitions retain the same Player and cancel pending cuts.
+    var id := hero.get_instance_id()
+    hero.combat.spatial_cut_pending = true
+    city.room_manager.enter_room()
+    await frames(5)
+    check(hero.get_instance_id() == id and get_tree().get_nodes_in_group("player").size() == 1 and not hero.combat.spatial_cut_pending, "Interior keeps one Player and cancels queued cut")
+    city.room_manager.exit_room()
+    await frames(5)
+    check(hero.get_instance_id() == id and InputContextManager.gameplay_enabled(), "Street camera and gameplay return after interior")
+    # Terminal toggling remains electrical-world interaction with no ink reward.
+    hero.set_animation_preview_locked(true)
+    hero.global_position = Vector2(4254,250)
+    await frames(4)
+    var ink := LumManager.local_charge
+    for i in 4:
+        await tap("interact")
+    check(LumManager.local_charge == ink, "Electrical terminal toggles do not farm ink charge")
+    var failed := 0
+    for item in checks:
+        if not item["pass"]: failed += 1
+    var file := FileAccess.open(output_dir.path_join("CANON_RULES_TESTS.json"),FileAccess.WRITE)
+    file.store_string(JSON.stringify({"checks":checks,"failed":failed,"engine":Engine.get_version_info()},"  "))
+    city.queue_free()
+    await frames(3)
+    SaveManager.state = SaveManager.DEFAULT_STATE.duplicate(true)
+    SaveManager.save_game()
+    print("RESULT: %d checks, %d failed" % [checks.size(),failed])
+    get_tree().quit(1 if failed else 0)

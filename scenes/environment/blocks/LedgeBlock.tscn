@@ -1,0 +1,38 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/modular_environment_object.gd" id="1_block"]
+[ext_resource type="Texture2D" path="res://assets/environment/tile_blocks/ledge_block_rgb.png" id="2_texture"]
+
+[sub_resource type="RectangleShape2D" id="BlockShape"]
+size = Vector2(108, 22)
+
+[sub_resource type="Shader" id="BackgroundShader"]
+code = "shader_type canvas_item;\nvoid fragment() { vec4 c = texture(TEXTURE, UV); float hi = max(c.r, max(c.g, c.b)); float lo = min(c.r, min(c.g, c.b)); if (hi > 0.76 && hi - lo < 0.065) { c.a = 0.0; } COLOR *= c; }"
+
+[sub_resource type="ShaderMaterial" id="BackgroundMaterial"]
+shader = SubResource("BackgroundShader")
+
+[node name="LedgeBlock" type="StaticBody2D"]
+z_index = 2
+script = ExtResource("1_block")
+object_id = "ledge_block"
+destructible = false
+max_health = 99
+source_texture = ExtResource("2_texture")
+source_region = Rect2(280, 258, 1414, 285)
+visual_size = Vector2(112, 28)
+collision_size = Vector2(108, 22)
+remove_generated_background = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+material = SubResource("BackgroundMaterial")
+position = Vector2(0, 14)
+scale = Vector2(0.07920792079207921, 0.09824561403508772)
+texture = ExtResource("2_texture")
+region_enabled = true
+region_rect = Rect2(280, 258, 1414, 285)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 11)
+shape = SubResource("BlockShape")

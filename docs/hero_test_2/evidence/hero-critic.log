@@ -1,0 +1,12 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+BOT Start is immediately playable {"free_resource":true,"story_gate":false}
+BOT Run and stop {"run_speed_px_s":270.0,"stop_drift_px":13.29150390625}
+BOT Crouch under ceiling by ordinary movement {"cannot_stand":true,"reached":true,"still_crouched_after_release":true}
+BOT Jump under ceiling {"crouched":true,"rise_px":0.00701904296875}
+BOT Leaving ceiling {"standing":true}
+BOT Quick selection through touch UI {"cards_selected":12,"editor_steps_required":0,"quests_required":0}
+BOT Casting while moving {"charge":100.0,"effects":1,"x":272.83349609375}
+BOT Long upward flight {"camera_y":263.5,"flying":true,"local_y":-246.066146850586,"rise_px":720.066146850586}
+BOT Chair interaction near seat edge {"body_x":223.125,"chair_x":265,"distance_px":41.875,"seated":true}
+BOT COMPLETE

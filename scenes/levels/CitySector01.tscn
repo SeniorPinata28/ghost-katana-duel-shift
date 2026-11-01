@@ -1,0 +1,239 @@
+[gd_scene format=3 uid="uid://bs008pgbx0jdx"]
+
+[ext_resource type="Script" uid="uid://b7ussfd35fphj" path="res://scripts/levels/city_sector_01.gd" id="1_level"]
+[ext_resource type="Texture2D" uid="uid://bqsnjvq2213nt" path="res://assets/backgrounds/level01/background_far_night_city_skyline.png" id="2_ou14q"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/level01/upper_sky_from_existing.png" id="2_upper_sky"]
+[ext_resource type="PackedScene" path="res://scenes/actors/Player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/Drone.tscn" id="3_drone"]
+[ext_resource type="PackedScene" path="res://scenes/world/Checkpoint.tscn" id="5_checkpoint"]
+[ext_resource type="PackedScene" path="res://scenes/world/Terminal.tscn" id="6_terminal"]
+[ext_resource type="Script" uid="uid://dcj408i2tkbbn" path="res://scripts/enemies/aurora_shooter.gd" id="7_6knct"]
+[ext_resource type="PackedScene" path="res://scenes/world/NetworkDoor.tscn" id="7_door"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/Boss.tscn" id="8_boss"]
+[ext_resource type="Texture2D" uid="uid://ccdomhk77rqay" path="res://assets/enemies/aurora/shooter_idle.png" id="8_lwmi0"]
+[ext_resource type="PackedScene" path="res://scenes/environment/sections/Ground.tscn" id="10_ground"]
+[ext_resource type="Texture2D" uid="uid://b1kwqn8eys2td" path="res://assets/environment/tile_blocks/breakable_block.png" id="11_340uu"]
+[ext_resource type="PackedScene" path="res://scenes/world/LightNetworkObject.tscn" id="17_light"]
+[ext_resource type="PackedScene" path="res://scenes/world/AuroraCamera.tscn" id="18_camera"]
+[ext_resource type="Texture2D" uid="uid://c53xrnbpxyhll" path="res://assets/platforms /    platform_neon_magenta_long.png.PNG" id="19_1j4m1"]
+[ext_resource type="PackedScene" path="res://scenes/world/AccidentSequence.tscn" id="19_accident"]
+[ext_resource type="Texture2D" uid="uid://dag6gd0p4lhx5" path="res://assets/platforms /    platform_neon_cyan.png.PNG" id="19_ancln"]
+[ext_resource type="PackedScene" path="res://scenes/world/DistributionNode.tscn" id="20_distribution"]
+[ext_resource type="Texture2D" uid="uid://c6oiee8gjaftt" path="res://assets/platforms /    platform_clean_future_cyan.png.PNG" id="21_1j4m1"]
+[ext_resource type="PackedScene" path="res://scenes/world/BossTrigger.tscn" id="21_boss_trigger"]
+[ext_resource type="Script" uid="uid://by35rfhjkf5id" path="res://scenes/jump_block.gd" id="23_6knct"]
+[ext_resource type="PackedScene" uid="uid://2q5hohc3jutt" path="res://scenes/environment/building.tscn" id="24_lwmi0"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_a3gqy"]
+
+[sub_resource type="RectangleShape2D" id="EnemyShape"]
+size = Vector2(77, 59)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6knct"]
+size = Vector2(965.38196, 119.42882)
+
+[node name="CitySector01" type="Node2D" unique_id=1250542929]
+position = Vector2(0, -3)
+script = ExtResource("1_level")
+
+[node name="BackgroundLayers" type="Node2D" parent="." unique_id=1228107072]
+z_index = -30
+
+[node name="UpperSky" type="Parallax2D" parent="BackgroundLayers"]
+scroll_scale = Vector2(0.08, 1)
+repeat_size = Vector2(2172, 2048)
+repeat_times = 4
+
+[node name="Sprite" type="Sprite2D" parent="BackgroundLayers/UpperSky"]
+texture_filter = 1
+position = Vector2(0, -2048)
+texture = ExtResource("2_upper_sky")
+centered = false
+
+[node name="FarCity" type="Parallax2D" parent="BackgroundLayers" unique_id=1940245903]
+scroll_scale = Vector2(0.08, 1)
+repeat_size = Vector2(2172, 0)
+repeat_times = 4
+
+[node name="Sprite" type="Sprite2D" parent="BackgroundLayers/FarCity" unique_id=1684417189]
+texture_filter = 1
+position = Vector2(0, -2)
+scale = Vector2(1, 0.9944751)
+texture = ExtResource("2_ou14q")
+centered = false
+
+[node name="Ground" parent="." unique_id=654407780 instance=ExtResource("10_ground")]
+physics_material_override = SubResource("PhysicsMaterial_a3gqy")
+
+[node name="Player" parent="." unique_id=482244267 instance=ExtResource("2_player")]
+position = Vector2(140, 540)
+
+[node name="DroneStart" parent="." unique_id=1325797241 instance=ExtResource("3_drone")]
+position = Vector2(1120, 500)
+
+[node name="DroneRoof" parent="." unique_id=953183752 instance=ExtResource("3_drone")]
+position = Vector2(2500, 420)
+
+[node name="DroneTower" parent="." unique_id=303899786 instance=ExtResource("3_drone")]
+position = Vector2(3200, 270)
+
+[node name="ShooterRoof" type="CharacterBody2D" parent="." unique_id=1595015640]
+position = Vector2(2741, 560)
+script = ExtResource("7_6knct")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ShooterRoof" unique_id=1965631369]
+shape = SubResource("EnemyShape")
+
+[node name="Sprite2D" type="Sprite2D" parent="ShooterRoof" unique_id=1073597956]
+texture_filter = 1
+position = Vector2(-0.99994636, 0.9999981)
+scale = Vector2(0.43415478, 0.48)
+texture = ExtResource("8_lwmi0")
+region_rect = Rect2(91, -5, 242, 261)
+
+[node name="ShooterGround" type="CharacterBody2D" parent="." unique_id=1462170137]
+position = Vector2(3350, 560)
+script = ExtResource("7_6knct")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ShooterGround" unique_id=974236735]
+shape = SubResource("EnemyShape")
+
+[node name="Sprite2D" type="Sprite2D" parent="ShooterGround" unique_id=302952241]
+texture_filter = 1
+scale = Vector2(0.48, 0.48)
+texture = ExtResource("8_lwmi0")
+region_rect = Rect2(118, 47, 870, 1350)
+
+[node name="CheckpointMid" parent="." unique_id=1341091760 instance=ExtResource("5_checkpoint")]
+position = Vector2(1835, 583)
+checkpoint_id = "sector_mid"
+spawn_offset = Vector2(0, -45)
+
+[node name="RooftopTerminal" parent="." unique_id=971404072 instance=ExtResource("6_terminal")]
+position = Vector2(4254, 222)
+
+[node name="DarkRouteDoor" parent="." unique_id=213360822 instance=ExtResource("7_door")]
+position = Vector2(4700, 313)
+network_id = "door_dark_route"
+circuit_id = "sector_b"
+open_when_powered = false
+size = Vector2(46, 150)
+
+[node name="Boss" parent="." unique_id=63728195 instance=ExtResource("8_boss")]
+position = Vector2(4540, 610)
+
+[node name="GameplayObjects" type="Node2D" parent="." unique_id=548542825]
+
+[node name="Light00" parent="GameplayObjects" unique_id=1374043106 instance=ExtResource("17_light")]
+position = Vector2(388, 355)
+network_id = "light_00"
+traversal_anchor = true
+
+[node name="Light01" parent="GameplayObjects" unique_id=1592093325 instance=ExtResource("17_light")]
+position = Vector2(960, 510)
+network_id = "light_01"
+traversal_anchor = true
+
+[node name="Light02" parent="GameplayObjects" unique_id=1006835380 instance=ExtResource("17_light")]
+position = Vector2(1360, 430)
+network_id = "light_02"
+traversal_anchor = true
+
+[node name="Light03" parent="GameplayObjects" unique_id=588792413 instance=ExtResource("17_light")]
+position = Vector2(1904, 404)
+network_id = "light_03"
+traversal_anchor = true
+
+[node name="AnchorA" parent="GameplayObjects" unique_id=151509966 instance=ExtResource("17_light")]
+position = Vector2(2308, 343)
+network_id = "anchor_a"
+circuit_id = "sector_b"
+traversal_anchor = true
+
+[node name="AnchorB" parent="GameplayObjects" unique_id=1399522454 instance=ExtResource("17_light")]
+position = Vector2(2813, 251)
+network_id = "anchor_b"
+circuit_id = "sector_b"
+traversal_anchor = true
+
+[node name="AnchorC" parent="GameplayObjects" unique_id=530974668 instance=ExtResource("17_light")]
+position = Vector2(3088, 382)
+network_id = "anchor_c"
+circuit_id = "sector_b"
+traversal_anchor = true
+
+[node name="Light07" parent="GameplayObjects" unique_id=368420226 instance=ExtResource("17_light")]
+position = Vector2(3700, 550)
+network_id = "light_07"
+circuit_id = "sector_b"
+traversal_anchor = true
+
+[node name="Camera00" parent="GameplayObjects" unique_id=1876356206 instance=ExtResource("18_camera")]
+position = Vector2(446, 156)
+camera_id = "cam_00"
+
+[node name="Camera01" parent="GameplayObjects" unique_id=1234414544 instance=ExtResource("18_camera")]
+position = Vector2(1660, 340)
+camera_id = "cam_01"
+
+[node name="Camera02" parent="GameplayObjects" unique_id=1307486195 instance=ExtResource("18_camera")]
+position = Vector2(3249, 166)
+camera_id = "cam_02"
+
+[node name="Camera03" parent="GameplayObjects" unique_id=1360431963 instance=ExtResource("18_camera")]
+position = Vector2(2343, 120)
+camera_id = "cam_03"
+
+[node name="AccidentSequence" parent="GameplayObjects" unique_id=2030451280 instance=ExtResource("19_accident")]
+position = Vector2(1423, 548)
+
+[node name="DistributionNode" parent="GameplayObjects" unique_id=812085342 instance=ExtResource("20_distribution")]
+position = Vector2(3820, 535)
+
+[node name="BossTrigger" parent="GameplayObjects" unique_id=1863342400 instance=ExtResource("21_boss_trigger")]
+position = Vector2(4250, 500)
+
+[node name="JumpBlock" type="AnimatableBody2D" parent="." unique_id=683724049]
+position = Vector2(185.37291, 616.2982)
+scale = Vector2(0.10047847, 0.10047847)
+script = ExtResource("23_6knct")
+
+[node name="BreakableBlock" type="Sprite2D" parent="JumpBlock" unique_id=587116343]
+position = Vector2(-411.7589, 395.12793)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("11_340uu")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="JumpBlock" unique_id=1045651790]
+position = Vector2(-381.90176, 375.22272)
+scale = Vector2(0.63226736, 0.61558)
+polygon = PackedVector2Array(-480.09338, -352.37793, 401.39014, -336.20996, 396.4712, 449.0752, -464.35254, 455.99707)
+
+[node name="Area2D" type="Area2D" parent="JumpBlock" unique_id=1940395881]
+position = Vector2(-342.09216, 405.0796)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="JumpBlock/Area2D" unique_id=1812739520]
+position = Vector2(-69.66687, -328.4287)
+scale = Vector2(0.999999, 0.999999)
+shape = SubResource("RectangleShape2D_6knct")
+
+[node name="Decorations" type="Node2D" parent="." unique_id=1592134041]
+position = Vector2(-91, 642)
+
+[node name="PlatformNeonCyan_png" type="Sprite2D" parent="Decorations" unique_id=710904412]
+position = Vector2(496, 5)
+texture = ExtResource("19_ancln")
+
+[node name="PlatformNeonMagentaLong_png" type="Sprite2D" parent="Decorations" unique_id=1017617295]
+position = Vector2(1789, 5)
+texture = ExtResource("19_1j4m1")
+
+[node name="PlatformCleanFutureCyan_png" type="Sprite2D" parent="Decorations" unique_id=1744035661]
+position = Vector2(3111, -5.75)
+scale = Vector2(1, 1.1019417)
+texture = ExtResource("21_1j4m1")
+
+[node name="Building" parent="." unique_id=2074461344 instance=ExtResource("24_lwmi0")]
+position = Vector2(604, 254)
+scale = Vector2(0.5, 0.5)
+

@@ -1,0 +1,74 @@
+{
+  "method": "headless real input route, no position assignment after scene load; no visual quality or iPad assessment",
+  "observations": [
+    {
+      "data": {
+        "free_resource": true,
+        "story_gate": false
+      },
+      "observation": "Start is immediately playable"
+    },
+    {
+      "data": {
+        "run_speed_px_s": 270.0,
+        "stop_drift_px": 13.29150390625
+      },
+      "observation": "Run and stop"
+    },
+    {
+      "data": {
+        "cannot_stand": true,
+        "reached": true,
+        "still_crouched_after_release": true
+      },
+      "observation": "Crouch under ceiling by ordinary movement"
+    },
+    {
+      "data": {
+        "crouched": true,
+        "rise_px": 0.00701904296875
+      },
+      "observation": "Jump under ceiling"
+    },
+    {
+      "data": {
+        "standing": true
+      },
+      "observation": "Leaving ceiling"
+    },
+    {
+      "data": {
+        "cards_selected": 12,
+        "editor_steps_required": 0,
+        "quests_required": 0
+      },
+      "observation": "Quick selection through touch UI"
+    },
+    {
+      "data": {
+        "charge": 100.0,
+        "effects": 1,
+        "x": 272.83349609375
+      },
+      "observation": "Casting while moving"
+    },
+    {
+      "data": {
+        "camera_y": 263.5,
+        "flying": true,
+        "local_y": -246.066146850586,
+        "rise_px": 720.066146850586
+      },
+      "observation": "Long upward flight"
+    },
+    {
+      "data": {
+        "body_x": 223.125,
+        "chair_x": 265,
+        "distance_px": 41.875,
+        "seated": true
+      },
+      "observation": "Chair interaction near seat edge"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Beam locks only after short warmup
+PASS Beam actually applies external slow
+PASS Wall interrupts lock
+PASS Wall releases slow
+PASS Damage removes real collision
+PASS Destroyed wall permits reacquisition
+PASS Out of range releases slow
+PASS Paused actor releases beam
+PASS Zone four and city facades contain hundreds of real demolition cells
+PASS Zone reset rebuilds collision and health for all cells
+PASS Actual AuroraDrone acquires nearby hero
+PASS Drone death releases slow
+DRONE_DESTRUCTION_FAILURES=0

@@ -1,0 +1,23 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Semi assist prefers closest forward angular target
+PASS Manual upward aim overrides assist
+PASS Wall blocks aim assist
+PASS Energy attack creates projectile on press/timed hand contact
+PASS Energy bolt does not shoot through wall
+PASS Base energy hit remains1damage
+PASS Legacy ammo save value preserved by energy fists
+PASS Neon attack doubles impact radius
+PASS Neon attack quadruples damage
+PASS Powered energy impact damages multiple visible targets
+PASS Powered area impact respects blocking wall
+PASS Powered shots keep old save format and ammo
+PASS Normal katana damage unchanged
+PASS Neon katana applies4xdamage
+PASS Expanded katana cannot hit through wall
+PASS Thunder base45preserved
+PASS Neon Thunder acquires real target400px away
+PASS Thunder keeps neon flight active
+PASS Expanded Neon Thunder actually deals180damage
+PASS Test exit restores save barrier
+ENERGY RESULTS 20/20

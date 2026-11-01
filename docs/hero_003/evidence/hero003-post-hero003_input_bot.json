@@ -1,0 +1,92 @@
+{
+  "checks": [
+    {
+      "check": "Touch entry enables isolated developer test",
+      "pass": true
+    },
+    {
+      "check": "One original Player",
+      "pass": true
+    },
+    {
+      "check": "Up replaces separate jump touch action",
+      "pass": true
+    },
+    {
+      "check": "Down crouches before choosing any tattoo",
+      "pass": true
+    },
+    {
+      "check": "Releasing down restores standing",
+      "pass": true
+    },
+    {
+      "check": "Up touch performs ordinary jump",
+      "pass": true
+    },
+    {
+      "check": "Ordinary jump lands without relocation",
+      "pass": true
+    },
+    {
+      "check": "Fist touch creates actual energy projectile",
+      "pass": true
+    },
+    {
+      "check": "Energy attack needs neither ammunition nor reload",
+      "pass": true
+    },
+    {
+      "check": "Neon touch enters flight",
+      "pass": true
+    },
+    {
+      "check": "Up touch steers flight upward",
+      "pass": true
+    },
+    {
+      "check": "Mobile stick accelerates horizontal flight",
+      "pass": true
+    },
+    {
+      "check": "Released controls brake flight to hover",
+      "pass": true
+    },
+    {
+      "check": "Neon fist has stronger damage and wider explosive area",
+      "pass": true
+    },
+    {
+      "check": "Second Neon touch exits flight",
+      "pass": true
+    },
+    {
+      "check": "Return removes test session barrier",
+      "pass": true
+    },
+    {
+      "check": "Return keeps one Player",
+      "pass": true
+    },
+    {
+      "check": "Story disk unchanged after hero mechanics test",
+      "pass": true
+    }
+  ],
+  "failed": 0,
+  "limitations": "Linux headless, not real iPad or visual judgement",
+  "method": "ScreenTouch/ScreenDrag; no hero state/position assignment or direct cast invocation",
+  "shots": [
+    {
+      "damage": 1,
+      "explosive": false,
+      "radius": 92.0
+    },
+    {
+      "damage": 4,
+      "explosive": true,
+      "radius": 184.0
+    }
+  ],
+  "total": 18
+}

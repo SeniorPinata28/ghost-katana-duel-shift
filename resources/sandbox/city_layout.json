@@ -1,0 +1,381 @@
+{
+  "schema": 1,
+  "ground_start": 4900,
+  "ground_end": 18200,
+  "zones": [
+    {
+      "id": "zone_00",
+      "name": "Вход в район",
+      "left": 5350,
+      "right": 7450,
+      "spawn_x": 5450,
+      "marker_y": 620
+    },
+    {
+      "id": "zone_01",
+      "name": "Жилые крыши",
+      "left": 7450,
+      "right": 9550,
+      "spawn_x": 7550,
+      "marker_y": 620
+    },
+    {
+      "id": "zone_02",
+      "name": "Кинетический двор",
+      "left": 9550,
+      "right": 11650,
+      "spawn_x": 9650,
+      "marker_y": 620
+    },
+    {
+      "id": "zone_03",
+      "name": "Сервисный квартал",
+      "left": 11650,
+      "right": 13750,
+      "spawn_x": 11750,
+      "marker_y": 620
+    },
+    {
+      "id": "zone_04",
+      "name": "Защитный рубеж",
+      "left": 13750,
+      "right": 15850,
+      "spawn_x": 13850,
+      "marker_y": 620
+    },
+    {
+      "id": "zone_05",
+      "name": "Дальний испытательный блок",
+      "left": 15850,
+      "right": 17950,
+      "spawn_x": 15950,
+      "marker_y": 620
+    }
+  ],
+  "buildings": [
+    {
+      "id": "building_00",
+      "name": "Мастерская 01",
+      "x": 5820,
+      "width": 400,
+      "height": 230,
+      "texture": "res://assets/home.png.png",
+      "region": [
+        0,
+        600,
+        1186,
+        1047
+      ],
+      "tint": "ffffff",
+      "doors": [
+        {
+          "x": 0,
+          "room_id": "tattoo",
+          "label": "Салон"
+        }
+      ]
+    },
+    {
+      "id": "building_01",
+      "name": "Жилой дом 02",
+      "x": 6500,
+      "width": 440,
+      "height": 265,
+      "texture": "res://assets/home.png.png",
+      "region": [
+        0,
+        600,
+        1186,
+        1047
+      ],
+      "tint": "d7e9ff",
+      "doors": []
+    },
+    {
+      "id": "building_02",
+      "name": "Сервисный корпус 03",
+      "x": 7180,
+      "width": 400,
+      "height": 300,
+      "texture": "res://assets/environment/tile_blocks/wall_block_rgb.png",
+      "region": [
+        177,
+        177,
+        903,
+        903
+      ],
+      "tint": "ffe8dc",
+      "doors": []
+    },
+    {
+      "id": "building_03",
+      "name": "Мастерская 04",
+      "x": 7920,
+      "width": 440,
+      "height": 335,
+      "texture": "res://assets/home.png.png",
+      "region": [
+        0,
+        600,
+        1186,
+        1047
+      ],
+      "tint": "ffffff",
+      "doors": [
+        {
+          "x": 0,
+          "room_id": "noodle",
+          "label": "Помещение"
+        }
+      ]
+    },
+    {
+      "id": "building_04",
+      "name": "Жилой дом 05",
+      "x": 8600,
+      "width": 400,
+      "height": 230,
+      "texture": "res://assets/home.png.png",
+      "region": [
+        0,
+        600,
+        1186,
+        1047
+      ],
+      "tint": "d7e9ff",
+      "doors": []
+    },
+    {
+      "id": "building_05",
+      "name": "Сервисный корпус 06",
+      "x": 9280,
+      "width": 440,
+      "height": 265,
+      "texture": "res://assets/environment/tile_blocks/wall_block_rgb.png",
+      "region": [
+        177,
+        177,
+        903,
+        903
+      ],
+      "tint": "ffe8dc",
+      "doors": []
+    },
+    {
+      "id": "building_06",
+      "name": "Мастерская 07",
+      "x": 10020,
+      "width": 400,
+      "height": 300,
+      "texture": "res://assets/home.png.png",
+      "region": [
+        0,
+        600,
+        1186,
+        1047
+      ],
+      "tint": "ffffff",
+      "doors": [
+        {
+          "x": 0,
+          "room_id": "bedroom",
+          "label": "Салон"
+        }
+      ]
+    },
+    {
+      "id": "building_07",
+      "name": "Жилой дом 08",
+      "x": 10700,
+      "width": 440,
+      "height": 335,
+      "texture": "res://assets/home.png.png",
+      "region": [
+        0,
+        600,
+        1186,
+        1047
+      ],
+      "tint": "d7e9ff",
+      "doors": []
+    },
+    {
+      "id": "building_08",
+      "name": "Сервисный корпус 09",
+      "x": 11380,
+      "width": 400,
+      "height": 230,
+      "texture": "res://assets/environment/tile_blocks/wall_block_rgb.png",
+      "region": [
+        177,
+        177,
+        903,
+        903
+      ],
+      "tint": "ffe8dc",
+      "doors": []
+    },
+    {
+      "id": "building_09",
+      "name": "Мастерская 10",
+      "x": 12120,
+      "width": 440,
+      "height": 265,
+      "texture": "res://assets/home.png.png",
+      "region": [
+        0,
+        600,
+        1186,
+        1047
+      ],
+      "tint": "ffffff",
+      "doors": [
+        {
+          "x": 0,
+          "room_id": "bathroom",
+          "label": "Помещение"
+        }
+      ]
+    },
+    {
+      "id": "building_10",
+      "name": "Жилой дом 11",
+      "x": 12800,
+      "width": 400,
+      "height": 300,
+      "texture": "res://assets/home.png.png",
+      "region": [
+        0,
+        600,
+        1186,
+        1047
+      ],
+      "tint": "d7e9ff",
+      "doors": []
+    },
+    {
+      "id": "building_11",
+      "name": "Сервисный корпус 12",
+      "x": 13480,
+      "width": 440,
+      "height": 335,
+      "texture": "res://assets/environment/tile_blocks/wall_block_rgb.png",
+      "region": [
+        177,
+        177,
+        903,
+        903
+      ],
+      "tint": "ffe8dc",
+      "doors": []
+    },
+    {
+      "id": "building_12",
+      "name": "Мастерская 13",
+      "x": 14220,
+      "width": 400,
+      "height": 230,
+      "texture": "res://assets/home.png.png",
+      "region": [
+        0,
+        600,
+        1186,
+        1047
+      ],
+      "tint": "ffffff",
+      "doors": [
+        {
+          "x": 0,
+          "room_id": "tattoo",
+          "label": "Салон"
+        }
+      ]
+    },
+    {
+      "id": "building_13",
+      "name": "Жилой дом 14",
+      "x": 14900,
+      "width": 440,
+      "height": 265,
+      "texture": "res://assets/home.png.png",
+      "region": [
+        0,
+        600,
+        1186,
+        1047
+      ],
+      "tint": "d7e9ff",
+      "doors": []
+    },
+    {
+      "id": "building_14",
+      "name": "Сервисный корпус 15",
+      "x": 15580,
+      "width": 400,
+      "height": 300,
+      "texture": "res://assets/environment/tile_blocks/wall_block_rgb.png",
+      "region": [
+        177,
+        177,
+        903,
+        903
+      ],
+      "tint": "ffe8dc",
+      "doors": []
+    },
+    {
+      "id": "building_15",
+      "name": "Мастерская 16",
+      "x": 16320,
+      "width": 440,
+      "height": 335,
+      "texture": "res://assets/home.png.png",
+      "region": [
+        0,
+        600,
+        1186,
+        1047
+      ],
+      "tint": "ffffff",
+      "doors": [
+        {
+          "x": 0,
+          "room_id": "noodle",
+          "label": "Помещение"
+        }
+      ]
+    },
+    {
+      "id": "building_16",
+      "name": "Жилой дом 17",
+      "x": 17000,
+      "width": 400,
+      "height": 230,
+      "texture": "res://assets/home.png.png",
+      "region": [
+        0,
+        600,
+        1186,
+        1047
+      ],
+      "tint": "d7e9ff",
+      "doors": []
+    },
+    {
+      "id": "building_17",
+      "name": "Сервисный корпус 18",
+      "x": 17680,
+      "width": 440,
+      "height": 265,
+      "texture": "res://assets/environment/tile_blocks/wall_block_rgb.png",
+      "region": [
+        177,
+        177,
+        903,
+        903
+      ],
+      "tint": "ffe8dc",
+      "doors": []
+    }
+  ]
+}

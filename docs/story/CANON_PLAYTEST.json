@@ -1,0 +1,1249 @@
+{
+  "events": [
+    {
+      "detail": {
+        "name": "Обычный татуировщик: авария рядом с салоном"
+      },
+      "event": "phase",
+      "frame": 0,
+      "seconds": 0.0
+    },
+    {
+      "detail": {
+        "frames": 3,
+        "x": 455.0,
+        "y": 617.0
+      },
+      "event": "walk_arrival",
+      "frame": 21,
+      "seconds": 0.35
+    },
+    {
+      "detail": {
+        "name": "Идти на помощь, пройти первую встречу осторожно"
+      },
+      "event": "phase",
+      "frame": 99,
+      "seconds": 1.65
+    },
+    {
+      "detail": {
+        "target": "entry"
+      },
+      "event": "interaction_discovered",
+      "frame": 115,
+      "seconds": 1.91666666666667
+    },
+    {
+      "detail": {
+        "dead": false,
+        "shots_attempted": 4,
+        "x": 1616.24682617188
+      },
+      "event": "ground_leg_end",
+      "frame": 633,
+      "seconds": 10.55
+    },
+    {
+      "detail": {
+        "name": "Контакт с Люмом: краска откликается"
+      },
+      "event": "phase",
+      "frame": 633,
+      "seconds": 10.55
+    },
+    {
+      "detail": {
+        "name": "Вернуться к ремеслу: мой салон и первый рисунок"
+      },
+      "event": "phase",
+      "frame": 736,
+      "seconds": 12.2666666666667
+    },
+    {
+      "detail": {
+        "frames": 270,
+        "x": 456.362854003906,
+        "y": 616.924133300781
+      },
+      "event": "walk_arrival",
+      "frame": 1006,
+      "seconds": 16.7666666666667
+    },
+    {
+      "detail": {
+        "name": "Испытать пространственный разрез катаной"
+      },
+      "event": "phase",
+      "frame": 1084,
+      "seconds": 18.0666666666667
+    },
+    {
+      "detail": {
+        "frames": 43,
+        "x": 314.585052490234,
+        "y": 616.924133300781
+      },
+      "event": "walk_arrival",
+      "frame": 1127,
+      "seconds": 18.7833333333333
+    },
+    {
+      "detail": {
+        "name": "Перечитать сохранение и проверить рисунок"
+      },
+      "event": "phase",
+      "frame": 1213,
+      "seconds": 20.2166666666667
+    },
+    {
+      "detail": {
+        "failures": [],
+        "observations": {
+          "active_cut_count": 1,
+          "before_contact_no_tattoos": true,
+          "complete": true,
+          "contact_complete": true,
+          "contact_grants_no_tattoos": true,
+          "cut_survives_swing": true,
+          "dead": false,
+          "default_debug_unlock": false,
+          "first_combat_survived": true,
+          "first_cut_persisted": true,
+          "flight_after_contact": false,
+          "frames": 1213,
+          "future_powers_unavailable": true,
+          "ink_after_cut": 40.0,
+          "ink_before_cut": 60.0,
+          "movement_after_contact": false,
+          "objective": "ПРОСТРАНСТВЕННЫЙ РАЗРЕЗ ОСВОЕН. ИССЛЕДУЙТЕ РАЙОН И УЗЕЛ СЕТИ",
+          "practice_target_confirmed": true,
+          "salon_before_contact_opened": true,
+          "tattoo_applied_at_salon": true,
+          "tattoo_persisted": true,
+          "teleports": 0
+        }
+      },
+      "event": "canonical_bot_finished",
+      "frame": 1213,
+      "seconds": 20.2166666666667
+    }
+  ],
+  "failures": [],
+  "observations": {
+    "active_cut_count": 1,
+    "before_contact_no_tattoos": true,
+    "complete": true,
+    "contact_complete": true,
+    "contact_grants_no_tattoos": true,
+    "cut_survives_swing": true,
+    "dead": false,
+    "default_debug_unlock": false,
+    "first_combat_survived": true,
+    "first_cut_persisted": true,
+    "flight_after_contact": false,
+    "frames": 1213,
+    "future_powers_unavailable": true,
+    "ink_after_cut": 40.0,
+    "ink_before_cut": 60.0,
+    "movement_after_contact": false,
+    "objective": "ПРОСТРАНСТВЕННЫЙ РАЗРЕЗ ОСВОЕН. ИССЛЕДУЙТЕ РАЙОН И УЗЕЛ СЕТИ",
+    "practice_target_confirmed": true,
+    "salon_before_contact_opened": true,
+    "tattoo_applied_at_salon": true,
+    "tattoo_persisted": true,
+    "teleports": 0
+  },
+  "path": [
+    {
+      "frame": 10,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Обычный татуировщик: авария рядом с салоном",
+      "x": 455.0,
+      "y": 617.0
+    },
+    {
+      "frame": 20,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Обычный татуировщик: авария рядом с салоном",
+      "x": 455.0,
+      "y": 617.0
+    },
+    {
+      "frame": 30,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Обычный татуировщик: авария рядом с салоном",
+      "x": 455.0,
+      "y": 617.0
+    },
+    {
+      "frame": 40,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Обычный татуировщик: авария рядом с салоном",
+      "x": 455.0,
+      "y": 617.0
+    },
+    {
+      "frame": 50,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Обычный татуировщик: авария рядом с салоном",
+      "x": 455.0,
+      "y": 617.0
+    },
+    {
+      "frame": 60,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Обычный татуировщик: авария рядом с салоном",
+      "x": 455.0,
+      "y": 617.0
+    },
+    {
+      "frame": 70,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Обычный татуировщик: авария рядом с салоном",
+      "x": 455.0,
+      "y": 617.0
+    },
+    {
+      "frame": 80,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Обычный татуировщик: авария рядом с салоном",
+      "x": 455.0,
+      "y": 617.0
+    },
+    {
+      "frame": 90,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Обычный татуировщик: авария рядом с салоном",
+      "x": 455.0,
+      "y": 617.0
+    },
+    {
+      "frame": 100,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 455.583343505859,
+      "y": 617.0
+    },
+    {
+      "frame": 110,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 489.333282470703,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 120,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 534.333251953125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 130,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 579.333251953125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 140,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 624.333251953125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 150,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 669.333251953125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 160,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 714.333251953125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 170,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 757.374938964844,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 180,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 763.624938964844,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 190,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 763.624938964844,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 200,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 763.624938964844,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 210,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 763.624938964844,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 220,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 763.624938964844,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 230,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 763.624938964844,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 240,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 763.624938964844,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 250,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 763.624938964844,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 260,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 763.624938964844,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 270,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 763.624938964844,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 280,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 763.624938964844,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 290,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 763.624938964844,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 300,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 763.624938964844,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 310,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 775.874938964844,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 320,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 820.458251953125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 330,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 865.458251953125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 340,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 910.458251953125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 350,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 955.458251953125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 360,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1000.45825195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 370,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1045.45825195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 380,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1090.45825195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 390,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1135.45825195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 400,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1180.45825195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 410,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1225.45825195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 420,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1270.45825195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 430,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1315.45825195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 440,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1339.46801757812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 450,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1353.86743164062,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 460,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1368.26684570312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 470,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1382.66625976562,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 480,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1397.06567382812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 490,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1411.46508789062,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 500,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1425.86450195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 510,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1440.26391601562,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 520,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1454.66333007812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 530,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1469.06274414062,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 540,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1483.46215820312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 550,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1497.86157226562,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 560,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1512.26098632812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 570,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1526.66040039062,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 580,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1541.05981445312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 590,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1554.32934570312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 600,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1568.72875976562,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 610,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1583.12817382812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 620,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1597.52758789062,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 630,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Идти на помощь, пройти первую встречу осторожно",
+      "x": 1611.92700195312,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 640,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Контакт с Люмом: краска откликается",
+      "x": 1617.16845703125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 650,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Контакт с Люмом: краска откликается",
+      "x": 1617.16845703125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 660,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Контакт с Люмом: краска откликается",
+      "x": 1617.16845703125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 670,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Контакт с Люмом: краска откликается",
+      "x": 1617.16845703125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 680,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Контакт с Люмом: краска откликается",
+      "x": 1617.16845703125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 690,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Контакт с Люмом: краска откликается",
+      "x": 1617.16845703125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 700,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Контакт с Люмом: краска откликается",
+      "x": 1617.16845703125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 710,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Контакт с Люмом: краска откликается",
+      "x": 1617.16845703125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 720,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Контакт с Люмом: краска откликается",
+      "x": 1617.16845703125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 730,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Контакт с Люмом: краска откликается",
+      "x": 1617.16845703125,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 740,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 1611.33508300781,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 750,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 1569.33508300781,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 760,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 1524.33508300781,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 770,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 1479.33508300781,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 780,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 1434.33508300781,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 790,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 1389.33508300781,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 800,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 1344.33508300781,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 810,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 1299.33508300781,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 820,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 1254.33508300781,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 830,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 1209.33508300781,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 840,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 1164.33508300781,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 850,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 1119.33508300781,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 860,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 1074.33508300781,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 870,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 1029.33508300781,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 880,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 984.335083007812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 890,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 939.335083007812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 900,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 894.335083007812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 910,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 849.335083007812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 920,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 804.335083007812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 930,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 759.335083007812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 940,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 714.335083007812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 950,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 669.335083007812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 960,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 624.335083007812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 970,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 579.335083007812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 980,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 534.335083007812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 990,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 489.335083007812,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1000,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 458.043395996094,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1010,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 456.362854003906,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1020,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 456.362854003906,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1030,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 456.362854003906,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1040,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 456.362854003906,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1050,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 456.362854003906,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1060,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 456.362854003906,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1070,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 456.362854003906,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1080,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Вернуться к ремеслу: мой салон и первый рисунок",
+      "x": 456.362854003906,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1090,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Испытать пространственный разрез катаной",
+      "x": 444.112854003906,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1100,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Испытать пространственный разрез катаной",
+      "x": 399.529510498047,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1110,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Испытать пространственный разрез катаной",
+      "x": 354.529510498047,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1120,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Испытать пространственный разрез катаной",
+      "x": 318.085052490234,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1130,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Испытать пространственный разрез катаной",
+      "x": 312.321166992188,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1140,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Испытать пространственный разрез катаной",
+      "x": 312.321166992188,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1150,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Испытать пространственный разрез катаной",
+      "x": 312.321166992188,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1160,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Испытать пространственный разрез катаной",
+      "x": 312.321166992188,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1170,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Испытать пространственный разрез катаной",
+      "x": 312.321166992188,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1180,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Испытать пространственный разрез катаной",
+      "x": 312.321166992188,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1190,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Испытать пространственный разрез катаной",
+      "x": 312.321166992188,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1200,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Испытать пространственный разрез катаной",
+      "x": 312.321166992188,
+      "y": 616.924133300781
+    },
+    {
+      "frame": 1210,
+      "inside": false,
+      "ledge_hanging": false,
+      "on_floor": true,
+      "stage": "Испытать пространственный разрез катаной",
+      "x": 312.321166992188,
+      "y": 616.924133300781
+    }
+  ],
+  "renderVerified": false
+}

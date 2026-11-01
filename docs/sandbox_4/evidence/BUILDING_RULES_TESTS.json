@@ -1,0 +1,201 @@
+{
+  "checks": [
+    {
+      "check": "Legacy 16.7 stays at street checkpoint",
+      "pass": true
+    },
+    {
+      "check": "Legacy tattoo, charge and ink stock survive",
+      "pass": true
+    },
+    {
+      "check": "Previous prototype detection migrates without replay",
+      "pass": true
+    },
+    {
+      "check": "Fresh game starts safely in bedroom",
+      "pass": true
+    },
+    {
+      "check": "No tattoo before application",
+      "pass": true
+    },
+    {
+      "check": "All room transitions retain one Player and floor",
+      "pass": true
+    },
+    {
+      "check": "Room change preserves actual injured state",
+      "pass": true
+    },
+    {
+      "check": "Room changes preserve ammunition and charge",
+      "pass": true
+    },
+    {
+      "check": "Tattoo chair collision prevents walking through base",
+      "pass": true
+    },
+    {
+      "check": "Workbench opens inside TattooRoom",
+      "pass": true
+    },
+    {
+      "check": "First drawing is blocked before Lum contact",
+      "pass": true
+    },
+    {
+      "check": "Explicit sketch selection is required",
+      "pass": true
+    },
+    {
+      "check": "Known first sketch can be selected",
+      "pass": true
+    },
+    {
+      "check": "First application is free and preserves ability charge",
+      "pass": true
+    },
+    {
+      "check": "Duplicate application is rejected",
+      "pass": true
+    },
+    {
+      "check": "Touch ink stabilization consumes exactly one finite sample",
+      "pass": true
+    },
+    {
+      "check": "Owned tattoo is visible on hand",
+      "pass": true
+    },
+    {
+      "check": "All 13 animation clips synchronize hand anchors and both facings",
+      "pass": true
+    },
+    {
+      "check": "Load restores current room with same live Player and charge",
+      "pass": true
+    },
+    {
+      "check": "Exit restores street camera and gameplay",
+      "pass": true
+    },
+    {
+      "check": "Ordinary J katana deals damage independently with no ink cost",
+      "pass": true
+    },
+    {
+      "check": "Dedicated F starts actual preparation",
+      "pass": true
+    },
+    {
+      "check": "Spatial cast deals line damage 2 only, costs 20 once",
+      "pass": true
+    },
+    {
+      "check": "One cut damages several targets once each",
+      "pass": true
+    },
+    {
+      "check": "Successful line triggers arm activation flash",
+      "pass": true
+    },
+    {
+      "check": "Reentry into same cut does not repeat damage",
+      "pass": true
+    },
+    {
+      "check": "Ability spend is persisted and live charge reloads",
+      "pass": true
+    },
+    {
+      "check": "Insufficient resource causes no line and no spend",
+      "pass": true
+    },
+    {
+      "check": "Two simultaneous cuts are supported",
+      "pass": true
+    },
+    {
+      "check": "Failed third cut neither spends ink nor removes prior trap",
+      "pass": true
+    },
+    {
+      "check": "Successful replacement obeys wall and active limit",
+      "pass": true
+    },
+    {
+      "check": "Cuts expire after three seconds",
+      "pass": true
+    },
+    {
+      "check": "Touch ability button and emulated mouse produce one paid cut",
+      "pass": true
+    },
+    {
+      "check": "Room change cancels preparation without spending",
+      "pass": true
+    },
+    {
+      "check": "Death during preparation creates no late cut and no spend",
+      "pass": true
+    },
+    {
+      "check": "Shooting interrupts spatial preparation without delayed charge or cut",
+      "pass": true
+    },
+    {
+      "check": "Room entry clears live cuts instead of freezing them",
+      "pass": true
+    },
+    {
+      "check": "Player sits at noodle counter",
+      "pass": true
+    },
+    {
+      "check": "Ramen order produces visible serving",
+      "pass": true
+    },
+    {
+      "check": "Cancel stands up and restores controls",
+      "pass": true
+    },
+    {
+      "check": "Fresh noodle sign is not auto-repaired",
+      "pass": true
+    },
+    {
+      "check": "Existing sign repair is preserved",
+      "pass": true
+    },
+    {
+      "check": "Electrical sign repair never charges Lum",
+      "pass": true
+    },
+    {
+      "check": "Ordinary target hit does not trigger Aurora",
+      "pass": true
+    },
+    {
+      "check": "Real cut triggers protected Aurora message without disabling floor",
+      "pass": true
+    },
+    {
+      "check": "Repeated trial does not repeat detection alert",
+      "pass": true
+    },
+    {
+      "check": "Read message completes event and restores gameplay",
+      "pass": true
+    },
+    {
+      "check": "Completed event stays completed after reload",
+      "pass": true
+    },
+    {
+      "check": "Future abilities stay unavailable",
+      "pass": true
+    }
+  ],
+  "failed": 0
+}

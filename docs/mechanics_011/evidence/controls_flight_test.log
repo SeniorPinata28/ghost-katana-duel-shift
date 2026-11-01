@@ -1,0 +1,21 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Floor ready
+PASS Up axis jumps
+PASS Held Up does not repeatedly jump
+PASS Down is physical crouch
+PASS Neon flight enabled
+PASS Neon power multipliers
+PASS Diagonal flight moves
+PASS Supplied wing reference replaces normal sprite
+PASS Flight brakes to hover
+PASS Drone slow lease accepted
+PASS Drone slow expires
+PASS Flight stops at solid wall
+PASS Same toggle exits and restores visual
+PASS Normal multipliers restored
+PASS Transition cancellation clears mode
+PASS Mobile Up replaces separate Jump
+PASS Stick Up holds vertical axis
+PASS Stick release releases Up
+CONTROLS_FLIGHT 18 checks, failures=0

@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://cj87pk40fefln"]
+
+[ext_resource type="Script" uid="uid://vd4y4jt25c5m" path="res://scripts/vehicles/race_level.gd" id="1_level"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/RoadTextureNode2D.tscn" id="2_cn2h6"]
+[ext_resource type="Script" uid="uid://cvjngjcn5n716" path="res://scripts/vehicles/race_vehicle.gd" id="2_vehicle"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/BikeNode2D.tscn" id="3_cn2h6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_near"]
+size = Vector2(1900, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_far"]
+size = Vector2(1900, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vehicle"]
+size = Vector2(60, 28)
+
+[node name="RaceSector02" type="Node2D" unique_id=129372855]
+script = ExtResource("1_level")
+
+[node name="RoadBounds" type="Node2D" parent="." unique_id=285356069]
+
+[node name="NearBoundary" type="StaticBody2D" parent="RoadBounds" unique_id=135493113]
+position = Vector2(640, 655)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RoadBounds/NearBoundary" unique_id=1214733645]
+shape = SubResource("RectangleShape2D_near")
+
+[node name="FarBoundary" type="StaticBody2D" parent="RoadBounds" unique_id=2070752748]
+position = Vector2(830, 360)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RoadBounds/FarBoundary" unique_id=1362642567]
+position = Vector2(-4, 1)
+shape = SubResource("RectangleShape2D_far")
+
+[node name="RoadTexture" parent="." unique_id=76924266 instance=ExtResource("2_cn2h6")]
+position = Vector2(-323, 192)
+
+[node name="LaneLabels" type="Node2D" parent="."]
+z_index = 3
+
+[node name="BoostPad" type="Node2D" parent="."]
+z_index = 2
+
+[node name="Glow" type="Polygon2D" parent="BoostPad"]
+polygon = PackedVector2Array(-52, -10, 44, -10, 58, 10, -38, 10)
+color = Color(0.10, 0.90, 1, 0.80)
+
+[node name="Core" type="Polygon2D" parent="BoostPad"]
+polygon = PackedVector2Array(-35, -5, 30, -5, 40, 5, -25, 5)
+color = Color(0.95, 1, 1, 0.95)
+
+[node name="PlayerVehicle" type="CharacterBody2D" parent="." unique_id=2070753157]
+position = Vector2(498, 512)
+script = ExtResource("2_vehicle")
+
+[node name="BikeNode2D" parent="PlayerVehicle" unique_id=645013319 instance=ExtResource("3_cn2h6")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerVehicle" unique_id=599700226]
+shape = SubResource("RectangleShape2D_vehicle")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1609838116]
+position = Vector2(640, 360)
+position_smoothing_enabled = true
+position_smoothing_speed = 5.0
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=518147352]
+
+[node name="Title" type="Label" parent="HUD" unique_id=1505288320]
+offset_left = 28.0
+offset_top = 22.0
+offset_right = 650.0
+offset_bottom = 54.0
+theme_override_colors/font_color = Color(0.357, 0.945, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "RACE SECTOR 02 — MECHANICS TEST"
+
+[node name="Status" type="Label" parent="HUD" unique_id=18479923]
+offset_left = 28.0
+offset_top = 58.0
+offset_right = 780.0
+offset_bottom = 88.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "MODE: BIKE (1 lane)    LANE: 08/16    SPEED: 0"
+
+[node name="Stats" type="Label" parent="HUD"]
+offset_left = 28.0
+offset_top = 88.0
+offset_right = 900.0
+offset_bottom = 118.0
+theme_override_colors/font_color = Color(0.78, 0.91, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "BOOST: READY    SCORE: 000000    DIST: 000.0    OFFROAD: 0/3"
+
+[node name="Message" type="Label" parent="HUD"]
+offset_left = 330.0
+offset_top = 132.0
+offset_right = 950.0
+offset_bottom = 172.0
+theme_override_colors/font_color = Color(1, 0.37, 0.50, 1)
+theme_override_font_sizes/font_size = 22
+text = ""
+horizontal_alignment = 1
+visible = false
+
+[node name="Controls" type="Label" parent="HUD" unique_id=836828710]
+offset_left = 28.0
+offset_top = 665.0
+offset_right = 1238.0
+offset_bottom = 704.0
+theme_override_colors/font_color = Color(0.82, 0.86, 0.94, 1)
+theme_override_font_sizes/font_size = 17
+text = "LEFT/RIGHT or A/D: speed    UP/DOWN or W/S: lane    1: bike    2: car"
+horizontal_alignment = 1

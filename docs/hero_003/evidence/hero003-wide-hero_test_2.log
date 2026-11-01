@@ -1,0 +1,38 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Build starts directly on hero test floor
+PASS Developer testing is enabled without quests
+PASS Exactly one Player in developer scene
+PASS All executable principles already unlocked
+PASS Keyboard down enters crouch
+PASS Crouch shrinks actual collision to 40
+PASS Crouch holds stable crouching pose
+PASS Release stands with full collision
+PASS Crouched walking is slower
+PASS Cannot stand inside low ceiling
+PASS Automatically stands after leaving ceiling
+PASS Dedicated touch button enters crouch
+PASS Touch release exits crouch
+PASS Ordinary jump still works
+PASS Dash available without story or application
+PASS Flight available without story or application
+PASS Every one of twelve actions selected in one step without blueprint menu
+PASS Touch ability works with unlimited resource
+PASS Resource accounting can be enabled for tests
+PASS Default test mode prevents accidental damage death
+PASS Tester can sit on chair
+PASS Standing restores control
+PASS Two fingers: crouch button survives horizontal joystick movement
+PASS Two-finger release clears crouch without stuck input
+PASS Releasing downward joystick preserves held crouch button
+PASS Releasing final down-input owner restores standing
+PASS Barrier placed for combination test
+PASS Selecting another ability preserves active effect
+PASS Existing blast prototype is unlocked for developer
+PASS Test projectile actually flies toward hero
+PASS Reflection reverses a real moving projectile
+PASS Unlimited mode message does not claim charge was spent
+PASS Accident reaction ends after 0.65 seconds
+PASS Contact completes near core without indefinite button hold
+PASS Injury animation is not looped
+RESULT 35 checks; 0 failed

@@ -1,0 +1,16 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Rejected bridge absent from normal ability menu
+PASS Crouching is not a selectable tattoo ability
+PASS Actual animation contact creates spatial line during flight
+PASS Flight legacy cut has actual440px length
+PASS Extended line deals actual amplified damage
+PASS Custom cut executes in flight
+PASS Custom effect actual reach and damage amplified
+PASS Custom cut can be cast against destructible wall
+PASS Custom cut damages front destructible block
+PASS Intact destructible wall blocks damage behind it
+PASS Intact demolition block actually stops walking Player
+PASS Player actually walks through destroyed block
+PASS Exit clears transient slow and flight
+PASS Exit restores normal save writes

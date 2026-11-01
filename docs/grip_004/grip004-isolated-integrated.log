@@ -1,0 +1,33 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Full game starts in bedroom, not detached test scene
+PASS Fresh story progress stays locked outside testing
+PASS Touch launcher enters integrated test room without quest
+PASS Entry preserves exactly one existing Player
+PASS Developer access temporarily enables implemented actions
+PASS All four executable principles available inside room
+PASS Save write barrier active during testing
+PASS Autosave and direct writes cannot alter story disk state
+PASS Reset cannot delete story save during testing
+PASS Load cannot tear down active test session
+PASS Movement tuning changes actual shared Player component
+PASS Feedback freezes exact player context while typing
+PASS Builder report contains comment, ability and live tuning
+PASS Builder report is saved locally
+PASS Closing feedback resumes test control
+PASS Test death respawns without losing session snapshot
+PASS Exit returns to original game room
+PASS Exit restores original Player and position
+PASS Story and Lum contact restored; test changes do not leak
+PASS Developer overrides and ammunition restored
+PASS Experimental movement settings do not silently change story balance
+PASS Save writes resume normally after exit
+PASS Game UI and Tattoo Lab processing restored
+PASS Repeated entry has consistent selected-ability label
+PASS Repeated entry labels match reset developer flags
+PASS Saved test tuning is restored inside the test room
+PASS Salon door menu can enter test room
+PASS Salon entry returns to same salon
+PASS Street quick entry restores street position and camera
+PASS Scene disposal restores state and removes save barrier
+RESULT 30 checks; 0 failed

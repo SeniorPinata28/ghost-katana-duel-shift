@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="RectangleShape2D" id="GroundShape"]
+size = Vector2(5000, 100)
+
+[node name="Ground" type="StaticBody2D"]
+position = Vector2(2450, 670)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("GroundShape")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-2500, -50, 2500, -50, 2500, 50, -2500, 50)
+color = Color(0.055, 0.075, 0.12, 1)
+
+[node name="WalkableTop" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-2500, -50, 2500, -50, 2500, -28, -2500, -28)
+color = Color(0.22, 0.27, 0.34, 1)
+
+[node name="NeonEdge" type="Line2D" parent="."]
+points = PackedVector2Array(-2500, -50, 2500, -50)
+width = 3.0
+default_color = Color(0, 0.75, 0.9, 0.75)

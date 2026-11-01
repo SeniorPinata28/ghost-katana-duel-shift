@@ -1,0 +1,14 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Energy wave cannot damage an enemy behind an intact wall
+PASS Gravity sphere stops before a wall and cannot pull or damage through it
+PASS Removing the blocking wall makes the same wave damage the target
+PASS Orbiting physical props stop at floor and wall instead of clipping through them
+PASS Portals transport a moving physical prop without amplifying momentum
+PASS Per-body portal cooldown prevents an immediate portal loop
+PASS Corpses cannot support or trap the Player capsule
+PASS Corpses participate in world impulse, gravity and levitation
+PASS Corpse responds to actual physical impulse
+PASS Interrupted or corrupt main save recovers the previous atomic backup
+PASS Previous build save namespace migrates without modifying the original
+WORLD_INTERACTION011 RESULTS 11/11

@@ -1,0 +1,28 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/environment/blocks/RoofBlock.tscn" id="1_roof"]
+[ext_resource type="PackedScene" path="res://scenes/environment/blocks/WallBlock.tscn" id="2_wall"]
+[ext_resource type="PackedScene" path="res://scenes/environment/blocks/LedgeBlock.tscn" id="3_ledge"]
+[ext_resource type="PackedScene" path="res://scenes/environment/blocks/CornerLeft.tscn" id="4_left"]
+[ext_resource type="PackedScene" path="res://scenes/environment/blocks/CornerRight.tscn" id="5_right"]
+[ext_resource type="PackedScene" path="res://scenes/environment/blocks/BreakableBlock.tscn" id="6_break"]
+
+[node name="BlockPalette" type="Node2D"]
+
+[node name="RoofBlock" parent="." instance=ExtResource("1_roof")]
+position = Vector2(96, 96)
+
+[node name="WallBlock" parent="." instance=ExtResource("2_wall")]
+position = Vector2(224, 96)
+
+[node name="LedgeBlock" parent="." instance=ExtResource("3_ledge")]
+position = Vector2(352, 96)
+
+[node name="CornerLeft" parent="." instance=ExtResource("4_left")]
+position = Vector2(480, 96)
+
+[node name="CornerRight" parent="." instance=ExtResource("5_right")]
+position = Vector2(608, 96)
+
+[node name="BreakableBlock" parent="." instance=ExtResource("6_break")]
+position = Vector2(736, 96)

@@ -1,0 +1,191 @@
+{
+  "engine": "Godot 4.6.3",
+  "mode": "Linux headless --fixed-fps 60; isolated XDG directories per test",
+  "scene_count": 22,
+  "pass_checks": 469,
+  "device_verified": false,
+  "results": [
+    {
+      "test": "bots_input_walkthrough",
+      "exit": 0,
+      "pass_lines": 14,
+      "failures": [],
+      "summary": []
+    },
+    {
+      "test": "building_rules_test",
+      "exit": 0,
+      "pass_lines": 49,
+      "failures": [],
+      "summary": [
+        "RESULT 49 checks; 0 failed"
+      ]
+    },
+    {
+      "test": "building_story_bot",
+      "exit": 0,
+      "pass_lines": 0,
+      "failures": [],
+      "summary": [
+        "BOT 2629 building_bot_finished {\"failures\":[],\"observations\":{\"archive_read\":true,\"arm_mark\":true,\"bathroom\":true,\"chair_ui\":true,\"contact_complete\":true,\"dead\":false,\"event_complete\":true,\"frames\":2629,\"ink\":40.0,\"ink_after_cut\":60.0,\"ink_before_cut\":60.0,\"message_safe\":true,\"mirror_preview\":true,\"no_early_tattoo\":true,\"noodle_room\":true,\"one_player\":true,\"ramen_served\":true,\"returned_salon\":true,\"seated\":true,\"second_sketch_locked\":true,\"start_bedroom\":true,\"stood_up\":true,\"tattoo_applied\":true,\"tattoo_room\":true,\"teleports\":0}}"
+      ]
+    },
+    {
+      "test": "city_sandbox_test",
+      "exit": 0,
+      "pass_lines": 27,
+      "failures": [],
+      "summary": []
+    },
+    {
+      "test": "controls_flight_test",
+      "exit": 0,
+      "pass_lines": 18,
+      "failures": [],
+      "summary": []
+    },
+    {
+      "test": "drone_destruction_test",
+      "exit": 0,
+      "pass_lines": 12,
+      "failures": [],
+      "summary": []
+    },
+    {
+      "test": "energy_combat_test",
+      "exit": 0,
+      "pass_lines": 20,
+      "failures": [],
+      "summary": [
+        "ENERGY RESULTS 20/20"
+      ]
+    },
+    {
+      "test": "flight_attack_test",
+      "exit": 0,
+      "pass_lines": 5,
+      "failures": [],
+      "summary": []
+    },
+    {
+      "test": "grip_contact_test",
+      "exit": 0,
+      "pass_lines": 19,
+      "failures": [],
+      "summary": [
+        "GRIP RESULTS 19/19"
+      ]
+    },
+    {
+      "test": "hero003_input_bot",
+      "exit": 0,
+      "pass_lines": 18,
+      "failures": [],
+      "summary": []
+    },
+    {
+      "test": "hero003_integration_test",
+      "exit": 0,
+      "pass_lines": 14,
+      "failures": [],
+      "summary": []
+    },
+    {
+      "test": "hero_animation_006_test",
+      "exit": 0,
+      "pass_lines": 8,
+      "failures": [],
+      "summary": [
+        "HERO_ANIMATION_006 RESULT 8/8"
+      ]
+    },
+    {
+      "test": "hero_test_2",
+      "exit": 0,
+      "pass_lines": 35,
+      "failures": [],
+      "summary": [
+        "RESULT 35 checks; 0 failed"
+      ]
+    },
+    {
+      "test": "integrated_room_test",
+      "exit": 0,
+      "pass_lines": 30,
+      "failures": [],
+      "summary": [
+        "RESULT 30 checks; 0 failed"
+      ]
+    },
+    {
+      "test": "mechanics011_regression",
+      "exit": 0,
+      "pass_lines": 20,
+      "failures": [],
+      "summary": [
+        "MECHANICS011 RESULTS 20/20"
+      ]
+    },
+    {
+      "test": "tattoo_catalog_test",
+      "exit": 0,
+      "pass_lines": 31,
+      "failures": [],
+      "summary": [
+        "RESULT 31 checks; 0 failed"
+      ]
+    },
+    {
+      "test": "tattoo_lab_input_bot",
+      "exit": 0,
+      "pass_lines": 19,
+      "failures": [],
+      "summary": [
+        "RESULT 19 checks; 0 failed"
+      ]
+    },
+    {
+      "test": "tattoo_lab_rules_test",
+      "exit": 0,
+      "pass_lines": 48,
+      "failures": [],
+      "summary": [
+        "RESULT 48 checks; 0 failed"
+      ]
+    },
+    {
+      "test": "thunder_patch_test",
+      "exit": 0,
+      "pass_lines": 20,
+      "failures": [],
+      "summary": []
+    },
+    {
+      "test": "world005_ability_playtest",
+      "exit": 0,
+      "pass_lines": 37,
+      "failures": [],
+      "summary": [
+        "WORLD005 RESULTS 37/37"
+      ]
+    },
+    {
+      "test": "world_interaction011_test",
+      "exit": 0,
+      "pass_lines": 11,
+      "failures": [],
+      "summary": [
+        "WORLD_INTERACTION011 RESULTS 11/11"
+      ]
+    },
+    {
+      "test": "world_state011_test",
+      "exit": 0,
+      "pass_lines": 14,
+      "failures": [],
+      "summary": [
+        "WORLD_STATE011 RESULTS 14/14"
+      ]
+    }
+  ]
+}

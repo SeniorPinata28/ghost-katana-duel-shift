@@ -1,0 +1,62 @@
+{
+  "checks": [
+    {
+      "check": "Rejected bridge absent from normal ability menu",
+      "pass": true
+    },
+    {
+      "check": "Crouching is not a selectable tattoo ability",
+      "pass": true
+    },
+    {
+      "check": "Actual animation contact creates spatial line during flight",
+      "pass": true
+    },
+    {
+      "check": "Flight legacy cut has actual440px length",
+      "pass": true
+    },
+    {
+      "check": "Extended line deals actual amplified damage",
+      "pass": true
+    },
+    {
+      "check": "Custom cut executes in flight",
+      "pass": true
+    },
+    {
+      "check": "Custom effect actual reach and damage amplified",
+      "pass": true
+    },
+    {
+      "check": "Custom cut can be cast against destructible wall",
+      "pass": true
+    },
+    {
+      "check": "Custom cut damages front destructible block",
+      "pass": true
+    },
+    {
+      "check": "Intact destructible wall blocks damage behind it",
+      "pass": true
+    },
+    {
+      "check": "Intact demolition block actually stops walking Player",
+      "pass": true
+    },
+    {
+      "check": "Player actually walks through destroyed block",
+      "pass": true
+    },
+    {
+      "check": "Exit clears transient slow and flight",
+      "pass": true
+    },
+    {
+      "check": "Exit restores normal save writes",
+      "pass": true
+    }
+  ],
+  "failed": 0,
+  "total": 14
+}

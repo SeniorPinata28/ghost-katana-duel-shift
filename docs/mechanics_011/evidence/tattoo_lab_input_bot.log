@@ -1,0 +1,22 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS Ordinary movement from bedroom to door
+PASS Touch chooses normal bedroom-to-salon transition
+PASS Keyboard T opens Tattoo Lab at bench
+PASS Touch drag scrolls editor without changing configuration
+PASS Touch research unlocks four principles
+PASS Touch editor creates and installs actual custom scheme
+PASS Touch enters physical training room
+PASS Ordinary F applies equipped mechanism tattoo
+PASS Ordinary training keeps real charge intact
+PASS One touch activation spends exactly one cost
+PASS Bot walks through opened gate to objective
+PASS E collects objective after physically reaching it
+PASS Ordinary exit returns same Player to salon
+PASS Normal salon door returns to city
+PASS Ordinary street interaction enters service yard
+PASS Same tattoo solves real city episode
+PASS City application spends saved real charge
+PASS Ordinary city objective persists completion
+PASS Input route finishes alive with one Player
+RESULT 19 checks; 0 failed

@@ -1,0 +1,90 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/environment/blocks/RoofBlock.tscn" id="1_roof"]
+[ext_resource type="PackedScene" path="res://scenes/environment/blocks/WallBlock.tscn" id="2_wall"]
+[ext_resource type="PackedScene" path="res://scenes/environment/blocks/LedgeBlock.tscn" id="3_ledge"]
+[ext_resource type="PackedScene" path="res://scenes/environment/blocks/CornerLeft.tscn" id="4_left"]
+[ext_resource type="PackedScene" path="res://scenes/environment/blocks/CornerRight.tscn" id="5_right"]
+[ext_resource type="PackedScene" path="res://scenes/environment/blocks/BreakableBlock.tscn" id="6_break"]
+
+[node name="RoofTestSection" type="Node2D"]
+
+[node name="EntryCornerLeft" parent="." instance=ExtResource("4_left")]
+position = Vector2(2130, 503)
+object_id = "entry_corner_left"
+
+[node name="EntryRoof00" parent="." instance=ExtResource("1_roof")]
+position = Vector2(2400, 535)
+object_id = "entry_roof_00"
+
+[node name="EntryRoof01" parent="." instance=ExtResource("1_roof")]
+position = Vector2(2496, 535)
+object_id = "entry_roof_01"
+
+[node name="EntryRoof02" parent="." instance=ExtResource("1_roof")]
+position = Vector2(2592, 535)
+object_id = "entry_roof_02"
+
+[node name="EntryRoof03" parent="." instance=ExtResource("1_roof")]
+position = Vector2(2688, 535)
+object_id = "entry_roof_03"
+
+[node name="EntryRoof04" parent="." instance=ExtResource("1_roof")]
+position = Vector2(2784, 535)
+object_id = "entry_roof_04"
+
+[node name="WallTower00" parent="." instance=ExtResource("2_wall")]
+position = Vector2(2920, 343)
+object_id = "wall_tower_00"
+
+[node name="WallTower01" parent="." instance=ExtResource("2_wall")]
+position = Vector2(2920, 407)
+object_id = "wall_tower_01"
+
+[node name="WallTower02" parent="." instance=ExtResource("2_wall")]
+position = Vector2(2920, 471)
+object_id = "wall_tower_02"
+
+[node name="WallTower03" parent="." instance=ExtResource("2_wall")]
+position = Vector2(2920, 535)
+object_id = "wall_tower_03"
+
+[node name="AcrobatLedge00" parent="." instance=ExtResource("3_ledge")]
+position = Vector2(3100, 420)
+object_id = "acrobat_ledge_00"
+
+[node name="AcrobatLedge01" parent="." instance=ExtResource("3_ledge")]
+position = Vector2(3290, 350)
+object_id = "acrobat_ledge_01"
+
+[node name="BreakableBlock00" parent="." instance=ExtResource("6_break")]
+position = Vector2(3470, 506)
+object_id = "breakable_block_00"
+
+[node name="BreakableBlock01" parent="." instance=ExtResource("6_break")]
+position = Vector2(3534, 506)
+object_id = "breakable_block_01"
+
+[node name="BreakableBlock02" parent="." instance=ExtResource("6_break")]
+position = Vector2(3598, 506)
+object_id = "breakable_block_02"
+
+[node name="ExitCornerRight" parent="." instance=ExtResource("5_right")]
+position = Vector2(3710, 503)
+object_id = "exit_corner_right"
+
+[node name="TerminalRoof00" parent="." instance=ExtResource("1_roof")]
+position = Vector2(3920, 535)
+object_id = "terminal_roof_00"
+
+[node name="TerminalRoof01" parent="." instance=ExtResource("1_roof")]
+position = Vector2(4016, 535)
+object_id = "terminal_roof_01"
+
+[node name="TerminalRoof02" parent="." instance=ExtResource("1_roof")]
+position = Vector2(4112, 535)
+object_id = "terminal_roof_02"
+
+[node name="TerminalRoof03" parent="." instance=ExtResource("1_roof")]
+position = Vector2(4208, 535)
+object_id = "terminal_roof_03"
